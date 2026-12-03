@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATG Tickets: Booking West End and Touring Shows Without Guesswork | The Daily Verdict</title>
+    <meta name="description" content="How to book with ATG Tickets: genre filters, West End runs versus tours, pantomime timing, booking fees, and the seat extras worth paying for.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Entertainment &middot; Guide</span>
+    <h1>ATG Tickets: Booking West End and Touring Shows Without Guesswork</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Oct 18, 2026 &middot; 8 min read</div>
+        <p>The first thing worth knowing about ATG Tickets is that it sells directly for the venues it operates, and the site says so in one line: buy direct from venues, with transparent booking fees and no late-stage surprises. That sentence is the whole commercial argument. Everything else on the page — genres, tours, pantomimes, lounges — is a matter of choosing the right night.</p>
+        <h2>Genre first, show second</h2>
+        <p>The site's own navigation starts with mood rather than title, and it is the faster route in. Musicals, plays, comedy, concerts, dance, pantomime, family, opera, events, talks and film are all separate rails. If you are booking for a group, the genre rail is more useful than the poster rail, because it filters by what people will tolerate rather than by what is being promoted this week.</p>
+        <ul>
+            <li><strong>Musicals</strong> — the deepest rail, from long West End runs to touring productions.</li>
+            <li><strong>Plays</strong> — straight theatre, including limited runs that close quickly.</li>
+            <li><strong>Pantomime</strong> — seasonal, regional, and the best value for families.</li>
+            <li><strong>Family</strong> — the rail to use when the audience includes children.</li>
+            <li><strong>Comedy, dance, opera, talks, film</strong> — smaller rails, often single nights.</li>
+        </ul>
+        <h2>West End runs versus tours</h2>
+        <p>The distinction that catches people out is between a show with a long London run and a tour that visits several venues. A tour is not a lesser production, but it is a different booking: the dates are shorter, the venue changes, and availability is concentrated into a few weeks. The newly added titles illustrate the pattern — Hairspray is touring 12 venues, Mrs. Doubtfire 7 venues, Starlight Express 6 venues and MAMMA MIA! 3 venues, each across a defined window rather than an open-ended run.</p>
+        <p>Compare that with the West End list, where Disney's The Lion King at the Lyceum, Wicked at the Apollo Victoria and Cabaret at the Kit Kat Club are all selling months ahead with open-ended closing dates. If you want a specific date and a specific seat, the long runs are easier. If you want the show near home, the tour is the only option and the window is narrow.</p>
+        <h2>The calendar, in one table</h2>
+        <table>
+            <thead><tr><th>Production</th><th>Venue</th><th>Window</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>MAMMA MIA!</td><td>Tour, 3 venues</td><td>8 Dec 2026 – 4 Sep 2027</td></tr>
+            <tr>
+            <td>Starlight Express</td><td>Tour, 6 venues</td><td>26 May 2027 – 1 Jan 2028</td></tr>
+            <tr>
+            <td>Mrs. Doubtfire The Musical</td><td>Tour, 7 venues</td><td>12 Jan – 30 Dec 2027</td></tr>
+            <tr>
+            <td>Hairspray The Musical</td><td>Tour, 12 venues</td><td>2 Jul 2027 – 29 Jan 2028</td></tr>
+            <tr>
+            <td>Aladdin (Pantomime)</td><td>King's Theatre, Glasgow</td><td>21 Nov 2026 – 3 Jan 2027</td></tr>
+            <tr>
+            <td>Dick Whittington (Pantomime)</td><td>Opera House Manchester</td><td>5 Dec 2026 – 3 Jan 2027</td></tr>
+            <tr>
+            <td>Sleeping Beauty (Pantomime)</td><td>Bristol Hippodrome</td><td>4 Dec 2026 – 3 Jan 2027</td></tr>
+            <tr>
+            <td>Sleeping Beauty (Pantomime)</td><td>Milton Keynes Theatre</td><td>5 Dec 2026 – 10 Jan 2027</td></tr>
+            <tr>
+            <td>Disney's The Lion King</td><td>Lyceum Theatre</td><td>Until 25 Jul 2027</td></tr>
+            <tr>
+            <td>Wicked</td><td>Apollo Victoria Theatre</td><td>Until 29 May 2027</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/cac0BTOCw_by9zqDibNCaeFD7XbMFKvqmwG0BGVcUK_beHKsBgEkOPA_aUemE66dIYk4LI3nYQ9_bv9nZ7NbTxnCz4bKZz70uv_bBJ2j_a6YNVsA_c_c?url=https%3A%2F%2Fwww.atgtickets.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Atgtickets</a>.</p>
+        <h2>Pantomime is a timing decision</h2>
+        <p>Pantomimes are the most predictable part of the calendar and the easiest to get wrong. They open in late November or early December and close in the first week of January, which means the good dates sell out during the school holidays and the cheap dates sit in the last week of the run. The site currently promotes selected pantomimes with £30 tickets, and there is a family ticket offer page alongside it. If you are taking children, the £30 seats are usually the back of the stalls or the upper circle, which for pantomime is fine — the production is designed to be seen from a distance.</p>
+        <p>Book the week before Christmas or the first week of January if you want availability rather than atmosphere. Book the week between Christmas and New Year if you want the full audience reaction, and accept that you will pay for it.</p>
+        <blockquote><p>Buy direct from venues with ATG Tickets. Transparent booking fees, no late stage surprises.</p></blockquote>
+        <h2>Fees, offers and what the discount really covers</h2>
+        <p>Two offers are visible at the time of writing: 20% off selected performances in a Black Friday promotion, and the £30 pantomime tickets. Both carry asterisks, and the asterisk is the important part — selected performances means specific days and often specific price bands, not the whole run. Check the offer page rather than assuming the discount applies to the date you want.</p>
+        <p>On fees, the site's claim is transparency rather than absence. Booking fees exist; they are simply disclosed. The practical approach is to price the same seats through to checkout before comparing with a reseller, because a headline ticket price that excludes a fee is not a comparison. The site also carries a Trustpilot rating of 4.6 out of 5 from more than 56,000 reviews, which is high for ticketing and worth weighing against a cheaper unknown.</p>
+        <h2>The extras: which are worth it</h2>
+        <p>Three upsells appear on most show pages, and only one is reliably worth the money. The Ambassador Lounge gives you a place to sit before the show and during the interval, which matters at older venues with cramped foyers and short bars. Delivered at Seat means drinks and snacks come to you, useful if you are with someone who cannot stand for long. Drinks, Bites & Delights lets you pre-order before the day, which is convenience rather than value.</p>
+        <p>For a first visit, skip all three and see whether the venue actually needs them. For a birthday, an anniversary or a show at a theatre with one small bar, the lounge changes the evening more than a better seat does.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/cac0BTOCw_by9zqDibNCaeFD7XbMFKvqmwG0BGVcUK_beHKsBgEkOPA_aUemE66dIYk4LI3nYQ9_bv9nZ7NbTxnCz4bKZz70uv_bBJ2j_a6YNVsA_c_c?url=https%3A%2F%2Fwww.atgtickets.com%2F" target="_blank" rel="sponsored nofollow noopener">Book with ATG Tickets</a></p>
+        </div>
+        <p>A workable method: pick the genre, decide whether you want a London run or a tour near you, check the closing dates in the table above, then price the seats through to checkout so the fee is included. Confirm the offer terms before you commit, and book pantomimes early if the date is fixed — the run is short and the good weeks go first.</p>
+        <p style="font-size:13px;color:#888;">Atgtickets 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/cac0BTOCw_by9zqDibNCaeFD7XbMFKvqmwG0BGVcUK_beHKsBgEkOPA_aUemE66dIYk4LI3nYQ9_bv9nZ7NbTxnCz4bKZz70uv_bBJ2j_a6YNVsA_c_c?url=https%3A%2F%2Fwww.atgtickets.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorWay: ako nakupovať tonery, náplne a čistiace sady bez omylu | The Daily Verdict</title>
+    <meta name="description" content="Praktický sprievodca obchodom ColorWay: kódy tonerov pre HP, Canon a Brother, EcoTank náplne, multipacky, čistiace sady, batérie a to, čo sa nevyplatí.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Fashion &middot; Guide</span>
+    <h1>ColorWay: ako nakupovať tonery, náplne a čistiace sady bez omylu</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Sep 22, 2026 &middot; 8 min read</div>
+        <p>V obchode ColorWay sa nevyberá podľa toho, ako produkt vyzerá. Väčšinu sortimentu tvoria spotrebné diely — atramenty, tonery, čistiace prostriedky — a pri nich rozhoduje kód, nie obal. Kto príde s modelom tlačiarne v ruke, ušetrí desať minút. Kto hľadá „nejaký toner do HP“, odíde s nesprávnou kazetou a vráti sa o týždeň.</p>
+        <p>Ponuka je poskladaná z piatich rodín: atramenty a tonery, čistiace sady na elektroniku, batérie a nabíjačky, káble a predlžovačky, a doplnky okolo tlače — fotopapier, LED lampy, detské kresliace tablety. Prvé dve rodiny tvoria väčšinu objednávok a zároveň väčšinu vrátení, keď sa človek ponáhľa.</p>
+        <h2>Kód je dôležitejší než značka</h2>
+        <p>Každý produkt má vlastný kód (CW-...) a v názve uvedenú kompatibilitu. Pri toneroch ide o kombináciu kódu výrobcu a farby: HP radu 203 nájdete ako CF540A, CF541A, CF542A a CF543A podľa farby, Canon radu 045 a 046 ako samostatné kazety, Brother TN-2411, HP CF233A alebo HP CF279A pre menšie laserové tlačiarne. V tej istej rade potom stoja vedľa seba štandard a premium: HP 203 za 18,99 € a 28,49 €, Canon 045 za 14,99 €, Canon 046 premium za 29,99 €.</p>
+        <p>Rozdiel medzi štandardom a premium nie je v kóde, ale v náplni a cene. Ak tlačíte málo, štandard stačí a ušetrené peniaze dajte do druhej kazety, ktorá vám leží v zálohe. Ak tlačíte každý deň, premium sa vyplatí práve preto, že ho meníte menej často.</p>
+        <table>
+            <thead><tr><th>Rodina</th><th>Kódy v ponuke</th><th>Cena podľa ponuky</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>HP rada 203</td><td>CF540A čierna, CF541A azúrová, CF542A žltá, CF543A purpurová</td><td>18,99 € štandard, 28,49 € premium</td></tr>
+            <tr>
+            <td>Canon 045 / 046 / 051H</td><td>samostatné farebné kazety, 051H s vyššou náplňou</td><td>14,99 €, 29,99 €, 34,49 €</td></tr>
+            <tr>
+            <td>Brother TN-2411</td><td>jedna kazeta pre laserové modely</td><td>17,98 €</td></tr>
+            <tr>
+            <td>Epson EcoTank 101</td><td>4×100 ml pre L4150, L4160, L6160</td><td>19,68 €</td></tr>
+            <tr>
+            <td>HP GT51 / GT52</td><td>4×100 ml pre Ink Tank</td><td>17,21 €</td></tr>
+            <tr>
+            <td>Sublimačný atrament</td><td>4×200 ml</td><td>49,08 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/dfbfkPpqxWAnZOfKVLf9SP3v6MHnmeIeW9ItKhBA7n9zGWgnhJCkNLLBvkN_bbtTn96URxsbPP1ljYujRJrTFrUNpNuxWhkfyVLYqK32_asQ_c_c?url=https%3A%2F%2Fwww.colorway-shop.sk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Colorway Shop</a>.</p>
+        <h2>Kedy sa oplatí multipack</h2>
+        <p>Balíky fliaš sú pre domácnosť alebo kanceláriu, ktorá tlačí pravidelne. Epson 6×100 ml dyebased za 24,60 € a Brother multipack 4×100 ml za 15,25 € majú zmysel vtedy, keď miniete jednu farbu za pár týždňov — vtedy je výhodnejšie dokupovať po šiestich než po jednej. Pri jednorazovej tlači naopak platí, že atrament v otvorenej fľaši starne, takže veľký balík je len drahší spôsob, ako skladovať. Značka „Viac za menej“ pri produkte znamená práve toto: jedna cena za viac kusov, nie zľava na kvalite.</p>
+        <h2>Čistiace sady: kde priplatiť a kde nie</h2>
+        <p>Čistiaca sada 3v1 XL (CW-5200) za 10,12 € a menšia 2v1 (CW-4129) za 4,72 € riešia to isté v inom rozsahu: prach z klávesnice, odtlačky z displeja, neporiadok okolo portov. Stlačený vzduch 300 ml za 4,16 € alebo 500 ml za 5,49 € sa minie rýchlejšie, než človek čaká, takže väčšie balenie je pri pravidelnom používaní rozumnejšie. Mikrovláknová handrička CW-6108 za 1,88 € je najlacnejší spôsob, ako prestať škriabať displej papierovou vreckovkou.</p>
+        <p>Alkoholový sprej CW-3360 za 3,79 € patrí na povrchy a klávesnice, nie na obrazovky s antireflexnou vrstvou. Pri čistení platí jednoduché pravidlo: najprv suchá handrička, potom vlhká, nikdy opačne. Za 3,79 € je to najlacnejšia položka, ktorá dokáže zachrániť klávesnicu; drahšie sady majú zmysel až vtedy, keď čistíte viac zariadení pravidelne.</p>
+        <h2>Batérie, nabíjačky a káble</h2>
+        <p>Alkalické AA v blistri po štyroch za 3,31 € sú položka, ktorá sa nedá kúpiť zle — len zbytočne draho v trafike. Nabíjacie batérie s USB-C konektorom sú pre zariadenia, ktoré meníte často, a prémiová voľba pre tie, ktoré bežia mesiace. Z nabíjačiek stojí za pozornosť MagSafe Duo 15W za 27,06 € a nabíjačka do auta 3,4 A za 5,24 €; z káblov univerzálny 3v1 s otočnou koncovkou za 10,41 €. Batérie sa nekazia skladovaním tak rýchlo ako atrament, takže väčšie balenie je tu rozumné.</p>
+        <p>Predlžovačka 3× zásuvka + 6× USB za 27,93 € je riešenie pre stôl, kde je zásuviek menej než adaptérov. Kratšia verzia s dvoma zásuvkami a štyrmi USB portami je pre cestovnú tašku, dlhšia s 65 W nabíjačkou pre notebook. Ak však máte doma už dve, tretia nie je upgrade, len ďalší kábel pod stolom.</p>
+        <h2>Okolo tlače: papier, lampa, tablety</h2>
+        <p>Tretia vrstva ponuky nie je spotrebný materiál, ale doplnok, ktorý sa kupuje raz. Fotopapier ColorWay dáva zmysel vtedy, keď tlačiareň fotky naozaj tlačí; magnetická LED lampa s vlastnou batériou je pracovná lampa na stôl, nie dekorácia. Detské kresliace tablety patria k darčekom, ktoré sa nekupujú podľa parametrov, ale podľa toho, či dieťa kreslí. Bluetooth adaptér a USB hub alebo dokovacia stanica sú riešenie pre notebook s jedným portom, nie pre ten, ktorý má dva a stačí mu to.</p>
+        <p>Čistiaca súprava 10 v 1 na slúchadlá a klávesnicu je samostatná kapitola: štuple a medzery v klávesoch sa nedajú vyčistiť handričkou, na to treba tenké hroty a kefku. Kto čistí notebook raz za pol roka, vystačí s jednou sadou; kto má doma tri zariadenia, aj tak použije tú istú.</p>
+        <h2>Čo nekupovať</h2>
+        <ul>
+            <li>Toner bez overenia kódu. Číslo modelu tlačiarne je jediná spoľahlivá informácia, názov série nie.</li>
+            <li>Premium kazetu do tlačiarne, ktorú používate raz za mesiac. Náplň v nej zostarne skôr, než ju miniete.</li>
+            <li>Sublimačný atrament, ak nemáte sublimačnú tlačiareň. Je to iná technológia, nie „lepší atrament“.</li>
+            <li>Čistiaci sprej na obrazovky s antireflexnou vrstvou.</li>
+            <li>Šesť fliaš jednej farby, ak tlačíte prevažne čiernobielo.</li>
+            <li>Tretiu predlžovačku do tej istej izby.</li>
+        </ul>
+        <blockquote><p>Pri spotrebnom materiáli nerozhoduje, čo je v akcii, ale čo je napísané na štítku vašej tlačiarne.</p></blockquote>
+        <h2>Sklad, doprava a podpora</h2>
+        <p>Pri každom produkte je vidieť skladové množstvo, takže objednávka štyroch kusov, ktorých je na sklade päť, prejde bez čakania. Podpora je dostupná na čísle +421 948 167 700 a na adrese podpora@colorway.sk; podmienky dopravy a platby sú na samostatnej stránke a pri čistiacich prostriedkoch nájdete aj certifikáty bezpečnosti a návody. Firmy môžu ísť cez veľkoobchod, ktorý má vlastné podmienky. Ak si nie ste istí, či kazeta patrí do vášho modelu, je rýchlejšie napísať na podporu než objednať a vracať.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/dfbfkPpqxWAnZOfKVLf9SP3v6MHnmeIeW9ItKhBA7n9zGWgnhJCkNLLBvkN_bbtTn96URxsbPP1ljYujRJrTFrUNpNuxWhkfyVLYqK32_asQ_c_c?url=https%3A%2F%2Fwww.colorway-shop.sk%2F" target="_blank" rel="sponsored nofollow noopener">Prejsť do obchodu ColorWay</a></p>
+        </div>
+        <p>Model tlačiarne, kód kazety, počet kusov. Prvé dve veci rozhodnú o tom, či objednávka funguje, tretia o tom, či bola výhodná. Všetko ostatné v tomto obchode je už len doplnok k týmto trom otázkam.</p>
+        <p style="font-size:13px;color:#888;">Colorway Shop 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/dfbfkPpqxWAnZOfKVLf9SP3v6MHnmeIeW9ItKhBA7n9zGWgnhJCkNLLBvkN_bbtTn96URxsbPP1ljYujRJrTFrUNpNuxWhkfyVLYqK32_asQ_c_c?url=https%3A%2F%2Fwww.colorway-shop.sk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

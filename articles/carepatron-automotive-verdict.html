@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carepatron: Choose Practice Software by Tab Count | The Daily Verdict</title>
+    <meta name="description" content="Notes that draft themselves, reminders that send themselves, billing that runs itself. How a small practice should test practice management and EHR software.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Automotive &middot; Guide</span>
+    <h1>Carepatron: Choose Practice Software by Tab Count</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Aug 19, 2026 &middot; 8 min read</div>
+        <p>Count the tabs. That is the fastest way to judge any practice management system, and it takes one afternoon. Sit with whoever runs the clinic and follow a single appointment from booking to payment, writing down every window opened along the way: the calendar, the client record, the note, the invoice, the reminder, the message thread, the payment page. The number you reach is the real specification, and it is almost always higher than the number of features anyone lists on a sales page.</p>
+        <h2>Count the Tabs, Not the Features</h2>
+        <p>Feature lists are written for buyers who compare, not for people who work. A system can have scheduling, messaging, video, notes and billing and still cost six tabs per appointment because each lives in its own corner. Carepatron's own framing is the opposite: less tabs, more focus, with everything in one place. That is a testable claim, and the way to test it is to take the list from your afternoon count and check how many of those windows collapse into one screen.</p>
+        <h2>The Back Office Is Where the Hours Go</h2>
+        <p>Clinical work is not what burns a small practice out; the paperwork around it is. The site puts the point directly — the back office handles itself, you handle the care — and then names the three jobs it means: notes that draft themselves, reminders that send themselves, billing that runs itself. Whatever you think of the phrasing, those three are the correct list. Notes, reminders and invoices are the recurring tasks that expand to fill the evening, and they are the only part of a software decision that shows up in your week.</p>
+        <table>
+            <thead><tr><th>The moment</th><th>What the site claims</th><th>What to check in a trial</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Booking and rescheduling</td><td>Schedule in one place</td><td>Whether the calendar and the client record agree</td></tr>
+            <tr>
+            <td>Before the session</td><td>Reminders send themselves</td><td>How a reminder goes out and who can stop it</td></tr>
+            <tr>
+            <td>During the session</td><td>Notes draft themselves</td><td>How much typing is left after the draft</td></tr>
+            <tr>
+            <td>After the session</td><td>Billing runs itself</td><td>Whether the invoice follows the appointment</td></tr>
+            <tr>
+            <td>Between sessions</td><td>Message</td><td>Whether a thread stays attached to the client</td></tr>
+            <tr>
+            <td>Remote sessions</td><td>Meet</td><td>Whether a client can join from a phone, no app</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/055aLBtozxihe_bwDEtOs_aUkn4EjF3YIdonVfwcYpZAzedBfOqCrt_azyhAlS_b_ainv_aj0UnlBqPrVK3hX1h_bDEXdyYEr_bOaSvUUGahbhWH_ag_c_c?url=https%3A%2F%2Fcarepatron.com" target="_blank" rel="sponsored nofollow noopener">Shop Carepatron</a>.</p>
+        <p>Read the third column as your homework rather than the vendor's promise. Notes that draft themselves are only useful if the draft is closer to your format than a blank page; reminders only help if the client can reply to them; billing that runs itself saves nothing if you still reconcile payments by hand at month end. Each of those is a ten minute check during a trial and an expensive discovery after a year.</p>
+        <h2>What the Offer Is Really For</h2>
+        <p>The current offer is one dollar a month for the first three months, or half off the first year. Two structures, two different uses. The monthly version is a genuine trial: three months is long enough to run a full billing cycle, discover whether the note format suits your discipline, and find out whether reminders actually reduce no-shows. The annual version is a discount in exchange for commitment, and it only makes sense once you have already answered those questions. Taking the yearly price to save money before you know whether the system fits is the most common way small practices waste a subscription.</p>
+        <h2>Run One Real Week Before You Switch</h2>
+        <p>Do not migrate on a quiet week. Pick a normal week with the usual mix of new clients, cancellations and a late payment, and run the new system alongside the old one for those five days. Enter notes in both, send reminders from the new one, raise one invoice. By Friday you will know three things that no demo shows: how long a note really takes, whether the reminder landed, and whether the invoice was paid without a phone call. If the week is worse than the old way, the discount is irrelevant.</p>
+        <h2>What to Ignore in the Demo</h2>
+        <p>Ignore the dashboard. Everyone's dashboard looks calm in a demo, because it is full of test data and no one has cancelled at short notice. Ignore the feature count as well; a practice of one or two clinicians uses a small fraction of what any system offers, and paying attention to the whole list is how people end up choosing on capability they will never touch. The two things worth watching are how fast a client record opens and how many clicks it takes to finish a note, because those two happen dozens of times a week.</p>
+        <h2>The Data Question to Ask Early</h2>
+        <p>Ask, before the trial ends, what happens to your records if you leave. Every practice manager has heard a story about a system that could export appointments but not notes, or notes but not attachments. The question costs nothing to ask and it changes the decision: a system that hands your data back cleanly is one you can trial without risk, and one that does not is a commitment disguised as a subscription. Ask it in the same conversation as the price.</p>
+        <ul>
+            <li>Count the tabs for one full appointment before shopping.</li>
+            <li>Match that list against what a single screen shows.</li>
+            <li>Use the three month offer as a trial, not the year discount.</li>
+            <li>Run one normal week in parallel with your current system.</li>
+            <li>Ask how notes and attachments come back if you leave.</li>
+        </ul>
+        <blockquote><p>The system that saves you an evening a week is worth more than the one with the longest feature list.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Count the windows one appointment opens, then check whether scheduling, reminders, notes, billing and messaging collapse into one place. Test notes, reminders and invoices specifically, since those are the tasks that eat the evening. Use the one dollar for three months as a real trial across a full billing cycle, keep the annual discount for after you have decided, and ask how your data leaves before you put anything into it.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/055aLBtozxihe_bwDEtOs_aUkn4EjF3YIdonVfwcYpZAzedBfOqCrt_azyhAlS_b_ainv_aj0UnlBqPrVK3hX1h_bDEXdyYEr_bOaSvUUGahbhWH_ag_c_c?url=https%3A%2F%2Fcarepatron.com" target="_blank" rel="sponsored nofollow noopener">Try Carepatron</a></p>
+        </div>
+        <p>The offer terms and the feature descriptions above are the ones shown on the site; pricing, eligibility and the current Black Friday conditions can change, so confirm them on the page before you sign up.</p>
+        <p style="font-size:13px;color:#888;">Carepatron 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/055aLBtozxihe_bwDEtOs_aUkn4EjF3YIdonVfwcYpZAzedBfOqCrt_azyhAlS_b_ainv_aj0UnlBqPrVK3hX1h_bDEXdyYEr_bOaSvUUGahbhWH_ag_c_c?url=https%3A%2F%2Fcarepatron.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassPass: Plan the Week Before You Join | The Daily Verdict</title>
+    <meta name="description" content="How to use ClassPass well: compare studios, gyms and salons by the job they do, build a week that survives a busy calendar, and skip bookings you skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>ClassPass: Plan the Week Before You Join</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Sep 24, 2026 &middot; 8 min read</div>
+        <p>ClassPass does not sell you a gym. It sells access to thousands of studios, gyms and salons, wherever you happen to be — which is a different product from a membership tied to one building, and it fails for a different reason. People rarely quit because the equipment is wrong. They quit because the week never quite fits, and the bookings stop before the membership does.</p>
+        <h2>Three venue types, three different jobs</h2>
+        <p>The site puts studios, gyms and salons in one sentence, and the first useful move is to pull them apart. A studio sells a slot: you arrive at a time, you follow an instructor, you leave on a schedule that is not yours. A gym sells open floor and opening hours, which is freedom with no structure attached. A salon sells an appointment, meaning a specific pair of hands at a specific time. Each answers a different question about your week, and a single membership covering all three is only worth having if you know which question you are actually asking.</p>
+        <table>
+            <thead><tr><th>Venue type</th><th>The job it does</th><th>Check before you book</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Studio</td><td>A timed class with an instructor, where the schedule decides your evening</td><td>Class level, length, and how late you can cancel without losing the booking</td></tr>
+            <tr>
+            <td>Gym</td><td>Open-floor training whenever you can get there</td><td>Opening hours, and whether the equipment you actually use is listed</td></tr>
+            <tr>
+            <td>Salon</td><td>An appointment for a treatment or a cut</td><td>How far ahead slots appear, and travel time in both directions</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/356d35YgGnbDpvn_bWFsKWVaiWxsZ_bYBeq5CwcaX_ak49lnKrr3gRK2DHMrMZNPgt29WPaWOBQqjMKOzMEcScPRNkzHnAHh01_bLaYYc49QGg_c_c?url=https%3A%2F%2Fclasspass.com%2Ftry%2Ftradedoubler" target="_blank" rel="sponsored nofollow noopener">Shop Classpass</a>.</p>
+        <p>Read the table as a budget, not a menu. Most people can sustain one studio habit, one gym habit and roughly no salon habit at all, because the salon is the one that needs an appointment in the middle of a working day. If two of the three rows are not genuinely part of your week, the breadth you are paying for is decoration.</p>
+        <h2>Build the week, then choose the venues</h2>
+        <p>The order that works is the reverse of the one the site encourages. Open your calendar first and mark the three or four windows that are actually free and actually repeatable — a Tuesday evening, a Saturday morning, whatever survives contact with your job. Then look at which venues have something in those windows. Doing it the other way round, browsing a studio you like and trying to bend the week around it, produces the classic outcome: a membership that looks busy and a body that never goes.</p>
+        <p>Two anchors a week is a realistic start, and three is ambitious. Anything above that tends to survive the first fortnight and then collapse the first time a deadline lands on a Tuesday. A membership you use twice a week is cheaper per visit than one you use four times in the first month and never again.</p>
+        <h2>Distance is the cost nobody lists</h2>
+        <p>A studio twenty-five minutes away is not twenty-five minutes away. It is fifty minutes of travel, a changing room, and a reason to skip when it rains. The venues worth building a habit around are the ones you can reach without negotiating with yourself, and the ones near your commute or your front door win on that measure almost every time. Before committing to a neighbourhood you do not know, check what the network covers near home and near work separately; a location that suits one rarely suits the other.</p>
+        <p>This is also why city coverage matters more than the size of the total list. Thousands of studios across many cities is impressive on a homepage and irrelevant on a Wednesday, when the only question is what is within fifteen minutes of where you are standing.</p>
+        <h2>What a first month should look like</h2>
+        <ul>
+            <li>Book two anchors a week, not five, and put them in the calendar before you browse anything else.</li>
+            <li>Try one studio class, one open-floor gym session and one salon appointment in the first month to learn which format you actually keep.</li>
+            <li>Read the cancellation window on each venue before booking, because it varies and it is the rule that costs you money.</li>
+            <li>Keep one evening deliberately unbooked so a missed session has somewhere to move to.</li>
+            <li>Cancel or reschedule early rather than skipping silently; a skipped booking teaches you nothing about the venue.</li>
+        </ul>
+        <h2>Where the format goes wrong</h2>
+        <p>Three failures account for most wasted memberships. The first is booking in bulk for a week that turns out to be atypical, then watching the bookings expire. The second is choosing the most impressive studio in the city instead of the most convenient one, which converts a habit into an outing. The third is treating the salon side as a bonus: an appointment you would not have paid for separately is not a saving, it is an errand with a discount attached.</p>
+        <p>There is also a subtler trap in variety. A network with thousands of venues makes it easy to never return anywhere, and a class you take once teaches you very little: you spend the hour learning the room instead of training. Pick two or three venues and repeat them until the instructor knows your level. Novelty is the feature, but repetition is what produces the result.</p>
+        <h2>What to check before you commit</h2>
+        <p>Read the membership terms on the site rather than the marketing line. What you want to know is how bookings are counted, what happens to a booking you cancel late, whether a missed session is refunded, and what the notice period is if you want to stop. Those four answers decide whether the membership is flexible or merely advertised as flexible. If a term is unclear, treat it as the restrictive version, because that is how it will be applied.</p>
+        <blockquote><p>A network of thousands is worth exactly as much as the three venues you can reach on a Tuesday.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Decide which of the three jobs you are solving, find the venues that fit your real week, and start with <strong>two anchors a week</strong> rather than a full diary. Then read the cancellation and notice terms before you pay, because that is where the money is actually decided. Membership options and current pricing are listed on the site; confirm them there before joining.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/356d35YgGnbDpvn_bWFsKWVaiWxsZ_bYBeq5CwcaX_ak49lnKrr3gRK2DHMrMZNPgt29WPaWOBQqjMKOzMEcScPRNkzHnAHh01_bLaYYc49QGg_c_c?url=https%3A%2F%2Fclasspass.com%2Ftry%2Ftradedoubler" target="_blank" rel="sponsored nofollow noopener">Join ClassPass</a></p>
+        </div>
+        <p>Venue types and the access model described here come from the ClassPass site; availability differs by city, so confirm what is covered where you live before you commit.</p>
+        <p style="font-size:13px;color:#888;">Classpass 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/356d35YgGnbDpvn_bWFsKWVaiWxsZ_bYBeq5CwcaX_ak49lnKrr3gRK2DHMrMZNPgt29WPaWOBQqjMKOzMEcScPRNkzHnAHh01_bLaYYc49QGg_c_c?url=https%3A%2F%2Fclasspass.com%2Ftry%2Ftradedoubler" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

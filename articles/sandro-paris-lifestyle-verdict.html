@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandro Paris: build the winter look from two layers | The Daily Verdict</title>
+    <meta name="description" content="Sandro's Thanksgiving event takes 30% off, and A Winter Memory sets the styling. How to turn the campaign into two wearable layers, size them, and skip the rest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>Sandro Paris: build the winter look from two layers</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed May 15, 2026 &middot; 8 min read</div>
+        <p>Campaign photography is a bad shopping list and a good brief. It tells you the palette, the proportion and the mood, and it tells you nothing about whether the coat closes over a sweater. Sandro's holiday pages do both jobs at once: A Winter Memory sets the season's tone, Leather & Layers offers the pieces that produce it, and the Thanksgiving Event takes 30% off while you decide. The trick is to read the images as instructions rather than as an outfit to copy, then buy the two items that make the picture work on a real street in real weather.</p>
+        <h2>What A Winter Memory is actually telling you</h2>
+        <p>The holiday message on the site is about shared moments, and the campaign that carries it is built on texture rather than on print: leather with a sheen, wool with a nap, knitwear with a visible stitch. That is useful information. A winter wardrobe photographed this way is asking to be assembled from a small number of tactile pieces in a narrow palette, not from a statement print. If you take one thing from the campaign, take the rule it implies — one smooth surface, one soft surface, one dark base — and apply it to what you already own before you add anything.</p>
+        <h2>The Thanksgiving event, and what it changes</h2>
+        <p>Thirty percent off fall and winter styles is the strongest argument the site makes all season, and it is time-limited by definition. That matters more for outerwear than for anything else, because the coat you want is the item most likely to sell out in your size while you wait for a deeper discount that will not arrive. The event does carry exclusions, so the sequence should be: identify the one piece you would buy at full price, check that it is inside the event, check that your size exists, and only then let the 30% decide between two items you already wanted. Anything you add purely to make the discount feel bigger is a purchase the discount caused.</p>
+        <h2>Two layers, not a costume</h2>
+        <p>Leather & Layers is split into women's and men's, and both halves are organised around the same idea: something that blocks wind, something soft underneath. Leather holds a shape and stops the cold from cutting through; a knit or a cardigan under it adds warmth without adding bulk. Bought as a pair, they extend each other. Bought as a costume, they fail together, because the coat that photographs well open is often the coat that will not close over a chunky knit.</p>
+        <table>
+            <thead><tr><th>Order</th><th>What to buy</th><th>Why this one</th><th>The check</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>First</td><td>Leather outerwear</td><td>Block wind, hold shape</td><td>Closes over a knit</td></tr>
+            <tr>
+            <td>Second</td><td>Zip-neck knit or wool cardigan</td><td>Warmth without bulk</td><td>Sleeve length under the coat</td></tr>
+            <tr>
+            <td>Third</td><td>Wool scarf or hat</td><td>No fit risk, immediate use</td><td>Colour against the coat</td></tr>
+            <tr>
+            <td>Later</td><td>Suede sneakers</td><td>Finishes the look</td><td>Size and suede care</td></tr>
+            <tr>
+            <td>Skip</td><td>Anything decorative and size-critical</td><td>Hard to gift, harder to return</td><td>Whether you would wear it twice</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/1e4b4jr47WZL8yIEPCCfxO8ONuclwePMJbRRWKy62iSXFwlctdhwZQNpRhQJvFuqqVkiE1ESzxLKo_aVFSIwaYKjtkxwvnvRVC2dJ5nXsPQ_c_c?url=https%3A%2F%2Fus.sandro-paris.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sandro Paris</a>.</p>
+        <p>The order is the point. A coat chosen after the knit is a coat chosen around a garment you will wear all winter; a knit chosen after the coat is a knit that has to fit inside it. Working top to bottom in that table also keeps the basket honest, because the third and fourth rows are the ones that turn a two-piece purchase into a five-piece one.</p>
+        <h2>Sizing a layer you cannot try</h2>
+        <p>The measurements that decide whether a winter purchase works are not the ones printed on a size label. Across the shoulders, sleeve length, and the room left at the chest for a sweater underneath are what matter, and the third is the one nobody checks online. If you own a coat that fits well, measure it flat and compare those numbers with the size chart on the product page. If you are buying for someone else, buy the layer rather than the coat: a scarf or a hat has no size problem, and a cardigan forgives a little where a jacket does not. One further test is worth the effort — put the knit on, then the coat, then sit down. A sleeve that rides up at the desk is a sleeve you will stop wearing by January.</p>
+        <h2>Our Studio as a value test</h2>
+        <p>Our Studio points at the making rather than the markdown — construction, material, the way a piece is put together. It is not a shopping page, but it is the right second opinion before spending on a coat. A wool jacket explained through its construction is a different proposition from one shown only in a photograph, and that difference is what you are paying for once the 30% comes off. Read it after you have shortlisted, not before, or it will simply add options to a decision you had already made.</p>
+        <h2>The holiday season trap</h2>
+        <p>The page frames the season around shared moments, which is a pleasant way of saying that December shopping is done in a hurry. Two habits make that hurry expensive. The first is buying a complete look for an event that happens once, when a single layer would have been worn forty times. The second is ordering in the last week, when the sizes left are the sizes nobody else wanted. The event discount rewards early decisions; the calendar punishes late ones.</p>
+        <h2>Four things to leave in the basket</h2>
+        <ul>
+            <li>A coat in a size you have not compared with a size chart.</li>
+            <li>A knit bought to sit under a coat you have not measured.</li>
+            <li>Anything outside the event bought only to reach the 30%.</li>
+            <li>Suede for a winter that will be wet more often than dry.</li>
+        </ul>
+        <blockquote><p>The winter piece that earns its price is the one you reach for in February, when the campaign photographs are long gone.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/1e4b4jr47WZL8yIEPCCfxO8ONuclwePMJbRRWKy62iSXFwlctdhwZQNpRhQJvFuqqVkiE1ESzxLKo_aVFSIwaYKjtkxwvnvRVC2dJ5nXsPQ_c_c?url=https%3A%2F%2Fus.sandro-paris.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop the Sandro holiday event</a></p>
+        </div>
+        <p>Choose the coat first, the layer second, and treat the rest as optional. Prices, sizes and the exclusions attached to the Thanksgiving Event are shown on the product pages and move through the season, so confirm the final price and the return terms before you order.</p>
+        <p style="font-size:13px;color:#888;">Sandro Paris 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1e4b4jr47WZL8yIEPCCfxO8ONuclwePMJbRRWKy62iSXFwlctdhwZQNpRhQJvFuqqVkiE1ESzxLKo_aVFSIwaYKjtkxwvnvRVC2dJ5nXsPQ_c_c?url=https%3A%2F%2Fus.sandro-paris.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

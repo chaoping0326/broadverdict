@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dussl: five products, two of them sunscreen | The Daily Verdict</title>
+    <meta name="description" content="Dussl lists five products from £19 to £36. The order to use them, which three unlock the free £29 washbag, and what to leave out of a first order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>Dussl: five products, two of them sunscreen</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Sep 4, 2026 &middot; 8 min read</div>
+        <p>Dussl puts five products on its homepage and one word on repeat: daily. The range runs from a £21 cleanser to a £36 sunscreen, with a £19 after-sun gel, a £26 PM serum and a £21 lip oil in between, and the headings around them — “Daily UV protection”, “It’s SPF’in amazing”, “Healthy skin starts today” — all push in the same direction. That consistency is the useful part and also the trap: a brand that repeats one idea tends to make every product look essential to it. The question worth answering before you spend anything is narrower, and it is this: which two or three of these five would you actually finish?</p>
+        <h2>Two sunscreen products, two different jobs</h2>
+        <p>The lip oil and the sunscreen lotion are both sun protection, but they are not the same purchase made twice, and treating them as a pair is the quickest way to waste £21. The Lip Protection Oil carries SPF 25 in its own name, which makes its purpose explicit: lips burn, the skin there is thin, and most people never reapply anything to it. The Natural Mineral Sunscreen Lotion is the dearer of the two at £36, and its listing name tells you the format and the filter family but not the protection factor, so that figure has to come off the product page before you decide. If you burn mainly on the face and neck, the lotion is the one to buy first. If you already own a face sunscreen you trust and only your lips suffer, the oil is the cheaper fix.</p>
+        <h2>The £61 basket that unlocks the washbag</h2>
+        <p>The offer running on the site is <strong>20% off sitewide with the code EVERYTHING20</strong>, plus a free dussl washbag — valued at £29 on the page — when you buy any three products or a skincare set. Run the arithmetic and the second half of that offer is worth more than it looks. The three cheapest items in the range are the £19 after-sun gel, the £21 cleanser and the £21 lip oil, which come to £61; a £29 washbag against a £61 basket is close to half the spend coming back in goods. If you were going to buy three things anyway, the efficient move is to make the third item the cheapest one you will genuinely use rather than a second serum, because the threshold counts items, not value.</p>
+        <table>
+            <thead><tr><th>Product</th><th>Listed price</th><th>What it does in the routine</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Lip Protection Oil SPF 25</td><td>£21</td><td>Lips, on the move, needs reapplying</td></tr>
+            <tr>
+            <td>Natural Mineral Sunscreen Lotion</td><td>£36</td><td>The main daily UV step</td></tr>
+            <tr>
+            <td>Daily Hydrating Cleanser</td><td>£21</td><td>Step one, morning and night</td></tr>
+            <tr>
+            <td>Daily PM Calming Serum</td><td>£26</td><td>Evening only</td></tr>
+            <tr>
+            <td>Calming After Sun Gel</td><td>£19</td><td>Recovery after a long day outside</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e0c2KAUIrZTZ1ErswVGj0a39T2RXVmDzvZwgFkGFesf9akkWEKExgK79aWWEGeeQ2CKf20SqpNcVIlwjH4fPHJf0YF91bh7ruw8F_aR8z_aQ_c_c?url=https%3A%2F%2Fdussl.com" target="_blank" rel="sponsored nofollow noopener">Shop Dussl</a>.</p>
+        <h2>Morning and night are two separate baskets</h2>
+        <p>The five products split cleanly into a morning set and an evening set, and the split is where a first order usually goes wrong. Morning is sunscreen plus lip oil — £57 if you take both, £36 if you take the lotion alone. Evening is the cleanser and the PM serum, £47 together, and the “PM” in the serum’s name is doing real work: it is positioned for the end of the day, not as a layer to wear under sunscreen. The after-sun gel sits outside both routines, because it only earns its place on days when you have actually been out in the sun long enough to need it. Buy the morning pair first if you spend time outdoors; buy the evening pair first if your skin is reactive and the cleansing step is the one you want to fix before adding anything else.</p>
+        <h2>What “calming” is doing in the product names</h2>
+        <p>Two of the five — the Calming After Sun Gel and the Daily PM Calming Serum — share the word “calming”, and that is the closest the homepage comes to saying who the range is for. Read alongside “Be kind to your skin” and “Premium skincare products. Easy to apply. For all”, the positioning is a gentle, low-friction routine rather than a results-at-any-cost one. That matters for the buy decision in a practical way: if you already use a strong exfoliant or a prescription retinoid, a £26 calming serum is a reasonable buffer, but adding a £19 after-sun gel on top of a serum with the same intent is duplication. Pick one of the two, not both, unless you sunburn regularly.</p>
+        <h2>The order to apply them</h2>
+        <ul>
+            <li>Morning: cleanser, then the sunscreen lotion, then the lip oil — sunscreen last so nothing sits on top of it.</li>
+            <li>Evening: cleanser, then the PM serum; skip the serum on nights when skin feels tight rather than dry.</li>
+            <li>After-sun gel only on exposure days, and only on the areas that were actually in the sun.</li>
+            <li>Reapply the lip oil through the day; one morning application is not the point of an SPF lip product.</li>
+            <li>If you are buying three items for the washbag, make the third one you will finish, not a duplicate.</li>
+        </ul>
+        <h2>The gift route through the same five products</h2>
+        <p>The homepage carries a gifting heading — “Give the gift of great skin” — and the £29 washbag makes the three-item offer the obvious gift-shaped purchase, because the bag is a present inside the present. Gifts are also where skin-type guesswork costs most. The safest of the five to give is the sunscreen lotion at £36: it is the one product almost everyone should use daily and the one whose purpose needs no explanation. The lip oil at £21 is the low-risk second. The serum and the after-sun gel are the two to leave out of a gift unless you know the recipient’s skin, because both assume a concern the other person may not have.</p>
+        <blockquote><p>Three items, not three good items: the washbag counts what is in the basket, not the thought behind it.</p></blockquote>
+        <h2>What to check before you pay</h2>
+        <p>The homepage gives names and prices but not sizes, and size is what turns a £21 product into either a good or a bad buy — a 30ml cleanser and a 150ml cleanser at the same price are different propositions. Three things are worth confirming on each product page before checkout: the volume, the protection factor on the sunscreen lotion, and whether the after-sun gel is meant for face, body or both. The 20% code and the washbag offer are both live at the same time, and whether they combine is a question for the checkout rather than the homepage, so test the code with three items already in the basket instead of adding a fourth to qualify.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/e0c2KAUIrZTZ1ErswVGj0a39T2RXVmDzvZwgFkGFesf9akkWEKExgK79aWWEGeeQ2CKf20SqpNcVIlwjH4fPHJf0YF91bh7ruw8F_aR8z_aQ_c_c?url=https%3A%2F%2Fdussl.com" target="_blank" rel="sponsored nofollow noopener">Shop Dussl</a></p>
+        </div>
+        <p>If the choice still feels open, reduce it to two purchases: the £36 lotion and the £21 lip oil cover the daily habit the whole page is built around, and cost £57 before the sitewide code. Add a third item only when you can name the use it has in your week.</p>
+        <p style="font-size:13px;color:#888;">Dussl 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e0c2KAUIrZTZ1ErswVGj0a39T2RXVmDzvZwgFkGFesf9akkWEKExgK79aWWEGeeQ2CKf20SqpNcVIlwjH4fPHJf0YF91bh7ruw8F_aR8z_aQ_c_c?url=https%3A%2F%2Fdussl.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

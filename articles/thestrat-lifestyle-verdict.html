@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Strat: which room, which offer, which tower ticket | The Daily Verdict</title>
+    <meta name="description" content="Nine room categories, a $1,000 weekly roulette tournament and the tallest observation tower in the US: how to book The Strat by trip type.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>The Strat: which room, which offer, which tower ticket</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Apr 7, 2026 &middot; 8 min read</div>
+        <p>The Strat sells three different stays under one roof: a tower visit, a gaming trip and a room with a view. The booking page mixes all three, so the room list - Select, Elite, Elevate, Classic Grand, Boulevard, Tower, Elevated Tower, Classic Family, Elevated Boulevard - arrives before you have decided which of the three trips you are taking. Deciding that first makes the room choice almost mechanical: the tower trip needs one night and a late checkout, the gaming trip needs proximity to the casino floor, and the view trip needs a category high enough to make the elevator worth it.</p>
+        <h2>Rooms: four names, two footprints</h2>
+        <p>The categories split into two shapes. Select, Elite and Elevate come as King or Queen, which is the standard room block. Above them sit the suites: Classic Grand, Boulevard, Tower, Elevated Tower, Classic Family and Elevated Boulevard. Two footprints appear on the page, 574 square feet and 750 square feet, and both are described with a king bed and a sofa. Which footprint belongs to which name is the detail to check on the room you are actually reserving, because the difference between 574 and 750 square feet is the difference between a room and a small apartment.</p>
+        <h2>What is actually on the property</h2>
+        <table>
+            <thead><tr><th>Part of the resort</th><th>What is there</th><th>Why it changes the booking</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Tower and Observation Deck</td><td>the tallest observation tower in the United States</td><td>the reason to pay for a high floor or a tower ticket</td></tr>
+            <tr>
+            <td>Thrill rides and SkyJump</td><td>rides attached to the tower</td><td>a daytime plan, and weather-dependent</td></tr>
+            <tr>
+            <td>Casino</td><td>an 80,000 square foot floor</td><td>the reason to book a room near the elevator bank</td></tr>
+            <tr>
+            <td>Dining</td><td>Top of the World steakhouse, CHI Asian Kitchen, McCall's, Nunzio's Pizzeria, STRAT Cafe, 108 Eats, PT's Wings and Sports, Starbucks, Quick Bites</td><td>reservations matter more than room choice on a weekend</td></tr>
+            <tr>
+            <td>Shows</td><td>Rouge and the LA Comedy Club</td><td>an evening plan that pairs with a tower visit</td></tr>
+            <tr>
+            <td>Swim and Social</td><td>pool, bar and cafe</td><td>a reason to stay on property in the afternoon</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/523fxXwNfBI_bTbhdcoWVhf2CXdb1_bTqpGs7WbV3CRsdyQa8dvcGivTAQKqJeBmQ194Sgj0WYIwK_a_aDXhIypcuBhQO8rRTTbqaGmr53QBSw_c_c?url=https%3A%2F%2Fthestrat.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Thestrat</a>.</p>
+        <h2>Offers that change the total</h2>
+        <p>The special offers page carries more than a room rate. There is a senior discount, a U.S. military discount and 50 percent off tower admission for Vegas locals, which is the only offer that applies to a ticket rather than a stay. On the hotel side there is a Fall All In package, a room and breakfast buffet rate at the Strat Cafe, a non-refundable special rate and a Black Friday presale. The non-refundable rate is the one to read twice: it is cheaper because the flexibility is gone, and a Las Vegas trip is exactly the kind that moves.</p>
+        <h2>Dining is part of the booking</h2>
+        <p>Nine food and drink options sit inside the resort, and they are not interchangeable. Top of the World is the special-occasion table, CHI covers Asian, McCall's and PT's are the casual options, the Strat Cafe handles breakfast, and 108 Eats and Quick Bites cover the gaps. On a holiday weekend - Thanksgiving, Christmas, New Year's Eve - the page lists dedicated menus and specials for several of them, and those are the nights when walking in without a reservation is a gamble. Booking the table at the same time as the room is the single most useful thing a first-time visitor can do.</p>
+        <h2>Shows, the tower and the queue</h2>
+        <p>Rouge and the LA Comedy Club are the two evening shows on the site, and both pair naturally with a tower visit rather than competing with it. The tower itself is the anchor: the observation deck, the thrill rides and SkyJump all sit on the same structure, and 50 percent off tower admission for locals suggests the deck is priced as an attraction in its own right. If the plan is to go up at sunset, the ticket and the timing matter more than the room category - a high floor does not include the deck.</p>
+        <p>Two practical notes about the queue. The rides and SkyJump are outside, so a windy or wet evening can close them while the deck stays open, which is worth knowing before buying a combined ticket. And the comedy club and Rouge are separate bookings from the room, so a stay that looks like one purchase on the site is really three: room, show, tower. Deciding the order of those three is the same exercise as choosing the room.</p>
+        <h2>If the trip is about gaming</h2>
+        <p>The casino promotions are worth scanning before booking, not after. A $1,000 weekly Roulette Stadium Tournament, weekly mini crapless craps tournaments, a Golden Casino Linked Progressive and a Golden Linked 21+3 progressive all run on schedules rather than on demand. A trip planned around one of them needs a room for the right night, which is a different constraint from a trip planned around a show. For everyone else, the gaming floor is simply the reason the lobby is busy at two in the morning.</p>
+        <h2>Five checks before you reserve</h2>
+        <ul>
+            <li>Decide the trip first: tower, gaming or room, because the room list follows from it.</li>
+            <li>Read the square footage on the specific category rather than on the page as a whole.</li>
+            <li>Check whether the rate is refundable before choosing the non-refundable special.</li>
+            <li>Book the restaurant with the room if the stay includes a holiday weekend.</li>
+            <li>Ask whether the tower ticket is included, since a high floor is not the observation deck.</li>
+        </ul>
+        <blockquote><p>Book the trip you are taking and the room follows; book the room first and you will spend the stay working out why you are there.</p></blockquote>
+        <h2>The short answer</h2>
+        <p>For a first visit, one night in a Select or Elite room, a tower ticket and a table at Top of the World is the whole trip in three decisions. For a weekend with a show, book Rouge or the comedy club first and the room second. For a gaming trip, check the tournament calendar before the room list. For a family stay, the Classic Family suite is the one category named for the purpose. Rates are not printed on the page, so the price appears in the booking calendar - and it will differ by night far more than it differs by room category.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/523fxXwNfBI_bTbhdcoWVhf2CXdb1_bTqpGs7WbV3CRsdyQa8dvcGivTAQKqJeBmQ194Sgj0WYIwK_a_aDXhIypcuBhQO8rRTTbqaGmr53QBSw_c_c?url=https%3A%2F%2Fthestrat.com%2F" target="_blank" rel="sponsored nofollow noopener">Book The Strat</a></p>
+        </div>
+        <p>Room categories, offers and show schedules are as listed on the site; rates and availability change by date, so the price shown in the booking calendar is the one that applies.</p>
+        <p style="font-size:13px;color:#888;">Thestrat 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/523fxXwNfBI_bTbhdcoWVhf2CXdb1_bTqpGs7WbV3CRsdyQa8dvcGivTAQKqJeBmQ194Sgj0WYIwK_a_aDXhIypcuBhQO8rRTTbqaGmr53QBSw_c_c?url=https%3A%2F%2Fthestrat.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

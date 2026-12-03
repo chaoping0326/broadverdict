@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraCycle: finding the right programme for your waste | The Daily Verdict</title>
+    <meta name="description" content="Free recycling programmes, drop-off points, corporate partnerships and the TerraCycle Foundation. How to pick the route that actually accepts your item.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Cycling &middot; Guide</span>
+    <h1>TerraCycle: finding the right programme for your waste</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Dec 24, 2025 &middot; 8 min read</div>
+        <p>The most common mistake with TerraCycle is arriving with a bag of mixed rubbish and hoping. The site is a directory of separate programmes, each with its own accepted items, its own collection method and, in some cases, its own sponsor. The <strong>Coffee Bag and Pod Free Recycling Program</strong> that appears on the homepage is a good example of how narrow a programme can be: it exists because a specific sponsor funds it, and it accepts a specific waste stream. Reading the programme page before you read the mission page is the difference between recycling something and driving it somewhere that will not take it.</p>
+        <h2>Four doors, and only one of them is for households</h2>
+        <p>The homepage's navigation effectively points at four different users. <strong>What's new</strong> and the programme directory are for people who want to recycle a specific item. <strong>Find a drop-off</strong> is for people who would rather hand the waste over than post it. <strong>Corporate partnership opportunities</strong> is for brands that want to fund a programme. <strong>Invest in TerraCycle US</strong> and the <strong>TerraCycle Foundation</strong> are for entirely different audiences again. Deciding which door you are standing at saves more time than any amount of scrolling.</p>
+        <table>
+            <thead><tr><th>Route</th><th>Who it is for</th><th>What you actually do</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Programme search</td><td>Households with one specific waste type</td><td>Check accepted items, then collect separately</td></tr>
+            <tr>
+            <td>Find a drop-off</td><td>Anyone near a participating location</td><td>Check location hours before travelling</td></tr>
+            <tr>
+            <td>Free programme</td><td>Waste covered by a sponsor</td><td>Follow the packing and labelling rules exactly</td></tr>
+            <tr>
+            <td>Corporate partnership</td><td>Brands and manufacturers</td><td>Fund or host a programme for your packaging</td></tr>
+            <tr>
+            <td>TerraCycle Foundation</td><td>Charitable and community projects</td><td>Separate from the recycling programmes</td></tr>
+            <tr>
+            <td>Invest route</td><td>Investors, not recyclers</td><td>Not a consumer service</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/483cUhDIsTTNYpvfg0QSuZIfb4neoMUKJ4Cak3p8cEXx65Vns_aQnqCeJ5Mqc6Pab4_awNXWCF4iqqRainMBbR_bYRAEtlr3EToJtOJm3iX_aA_c_c?url=https%3A%2F%2Fwww.terracycle.com%2Fen-us%2F" target="_blank" rel="sponsored nofollow noopener">Shop Terracycle</a>.</p>
+        <h2>Free is a specific promise, not a general one</h2>
+        <p>Several programmes carry the word free in their name, and it means exactly what it says for that waste stream: no shipping cost to you, because a sponsor covers it. It does not mean every item on the site is free to send. Before you fill a box, read three lines on the programme page: what is accepted, whether the box or label is supplied, and whether there is a minimum or maximum quantity. Getting one of those wrong is the usual reason a parcel is refused, and the refusal is quiet — you simply do not get credited.</p>
+        <h2>Drop-off versus post: choose by volume and frequency</h2>
+        <p>A drop-off route suits small, frequent amounts and anyone who does not want packaging in the hallway for a month. Posting suits a household that already accumulates a specific item steadily, because the economics improve with volume and the collection point may be far away. The practical rule: if you would have to drive more than a short trip to reach a drop-off, collect for a few weeks and post instead. If you pass a drop-off point on your normal route, use it and keep the box out of your house.</p>
+        <h2>The unglamorous part is separation</h2>
+        <p>Every programme depends on you doing the sorting that your local council will not. That means one bin liner per waste stream, rinsed and dry, with the parts the programme excludes kept out. A capsule that still holds coffee grounds contaminates the batch; a bottle with a label the programme does not accept slows the line. This is not a moral point, it is a mechanical one: the receiving facility works at a scale where one wet bag can spoil a collection, and the rules exist because of that.</p>
+        <h2>How we are eliminating the idea of waste, read as a design brief</h2>
+        <p>The <strong>How we're Eliminating the Idea of Waste</strong> section and the <strong>Get to know TerraCycle</strong> block are the argument behind the directory: that some materials are only unrecyclable because no one has funded a route for them. That framing is useful when you are deciding whether to bother, because it tells you the programmes are sponsored experiments rather than permanent municipal services. A programme can close when a sponsor leaves. If a route you rely on matters to you, check it before each collection rather than assuming last year's page still exists.</p>
+        <h2>If you are a brand rather than a household</h2>
+        <p>The <strong>Corporate partnership opportunities</strong> route is the commercial side, and the question there is not which programme to join but what a programme would cost to run and what it would collect. Arrive with the packaging format, the annual tonnage you expect and the countries you sell in, because a programme is scoped to a waste stream and a geography. A brand that funds a narrow, well-labelled scheme usually gets more credit than one that funds a broad scheme nobody can find.</p>
+        <h2>A routine that keeps working</h2>
+        <ul>
+            <li>Identify the exact item first, then search for a programme that names it.</li>
+            <li>Read the accepted-items list and the exclusions before collecting anything.</li>
+            <li>Separate by stream from day one, rinsed and dry, in labelled bags.</li>
+            <li>Choose drop-off for small amounts near your route, post for steady volume.</li>
+            <li>Check that the programme is still open before each collection.</li>
+            <li>For a business, bring tonnage and geography to the partnership conversation.</li>
+        </ul>
+        <blockquote><p>A programme is a sponsored route, not a public service: it accepts one thing, on one set of rules, for as long as someone funds it.</p></blockquote>
+        <h2>What the site will not tell you</h2>
+        <p>It will not tell you whether a drop-off point near you is currently accepting material, and it will not promise that a programme will still exist next year. Those are the two questions worth asking by email or by phone before you commit a month of collecting. Everything else — the mission, the foundation, the investor page — is context that helps you understand why the directory is shaped the way it is, but none of it changes what goes in the box.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/483cUhDIsTTNYpvfg0QSuZIfb4neoMUKJ4Cak3p8cEXx65Vns_aQnqCeJ5Mqc6Pab4_awNXWCF4iqqRainMBbR_bYRAEtlr3EToJtOJm3iX_aA_c_c?url=https%3A%2F%2Fwww.terracycle.com%2Fen-us%2F" target="_blank" rel="sponsored nofollow noopener">Find a TerraCycle programme</a></p>
+        </div>
+        <p>In short: pick the door that matches who you are, confirm the accepted items for your exact waste, and separate before you collect. Sponsorship, programme lists and drop-off locations change over time, so the programme page you read on the day you pack is the one that governs whether your parcel is accepted.</p>
+        <p style="font-size:13px;color:#888;">Terracycle 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/483cUhDIsTTNYpvfg0QSuZIfb4neoMUKJ4Cak3p8cEXx65Vns_aQnqCeJ5Mqc6Pab4_awNXWCF4iqqRainMBbR_bYRAEtlr3EToJtOJm3iX_aA_c_c?url=https%3A%2F%2Fwww.terracycle.com%2Fen-us%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

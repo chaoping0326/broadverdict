@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveloka: the order to book flights, hotels and activities | The Daily Verdict</title>
+    <meta name="description" content="Flights, stays, timed attractions and cruises in one basket. What to lock in first, what to leave flexible, and how refund rules change the order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Travel &middot; Guide</span>
+    <h1>Traveloka: the order to book flights, hotels and activities</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Dec 14, 2025 &middot; 8 min read</div>
+        <p>A trip is not one purchase, it is four that depend on each other. Traveloka puts flights, stays, activities and cruises on the same page, which is convenient for browsing and dangerous for ordering: book the wrong thing first and the rest of the trip is built around a mistake. The rule that keeps it simple is to book in order of rigidity. Flights are the most rigid, attractions with timed entry are next, hotels are more forgiving than they look, and cruises are a separate decision entirely.</p>
+        <h2>Flights first, because everything else hangs off them</h2>
+        <p>The <strong>Flights</strong> entry point is where a trip actually becomes fixed. Until you know the arrival airport and the arrival time, you cannot choose a hotel sensibly or book a timed attraction for the same afternoon. Book the flight, then read back the arrival time and ask whether you would really make a 4pm entry after a long-haul landing. The honest answer is usually no. Leave the first evening empty and the trip gets easier, not shorter.</p>
+        <h2>Activities fall into two very different types</h2>
+        <p>The <strong>Trending Activities</strong> list mixes two categories that behave nothing alike. Timed-entry attractions — <strong>SUMMIT One Vanderbilt</strong>, <strong>teamLab Planets TOKYO</strong>, <strong>Madame Tussauds Hollywood</strong>, the <strong>9/11 Memorial Museum</strong> — are bought for a specific slot, so they constrain your day. Open-gate places — <strong>Bronx Zoo</strong>, <strong>Central Park Zoo</strong>, <strong>Grand Canyon West</strong>, the <strong>Palm Springs Aerial Tramway</strong> — can be bought for a date and used more loosely. Buy the timed ones once the flight is confirmed; buy the loose ones when you know the weather. There is also a third type worth recognising: the museum with a suggested time, such as the <strong>American Museum of Natural History</strong> or the <strong>Academy Museum of Motion Pictures</strong>, where a slot gets you in but does not limit how long you stay.</p>
+        <table>
+            <thead><tr><th>Booking stage</th><th>What to lock in</th><th>What to leave flexible</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Flights</td><td>Route, dates, arrival time</td><td>Seat selection, until prices settle</td></tr>
+            <tr>
+            <td>Timed attractions</td><td>Entry slot on a day you are definitely in the city</td><td>Nothing: the slot is the product</td></tr>
+            <tr>
+            <td>Open-gate attractions</td><td>The date only</td><td>Which day of the trip you actually go</td></tr>
+            <tr>
+            <td>Stays</td><td>Cancellation terms before the price</td><td>Room type, until the flight is confirmed</td></tr>
+            <tr>
+            <td>Cruises</td><td>Departure port and date</td><td>Shore excursions, usually sold separately</td></tr>
+            <tr>
+            <td>Transfers</td><td>Airport to first hotel</td><td>Everything after day one</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/06f0DYO_bbDIaM3OAxpPVH4XxCSYkxRM8pcnswU4AxqnLX5i7fIFEreOLNxXo3G8NtrAFkd7w17baykInU8NkdDOogvEuJmc5fXZtU3J1DA_c_c?url=https%3A%2F%2Fwww.traveloka.com%2Fen-au" target="_blank" rel="sponsored nofollow noopener">Shop Traveloka</a>.</p>
+        <h2>Theme parks are a day, not an hour</h2>
+        <p>The list includes <strong>Universal Studios Hollywood</strong>, <strong>Universal Studios Japan</strong> and <strong>Universal Studios Singapore</strong>. A park ticket is not an attraction for a spare afternoon: it is a full day, and often the reason for the trip. Put it on the day after arrival rather than the arrival day, keep the following morning light, and check whether the ticket is date-specific or open-dated before you buy. Buying a park ticket for the last day of a trip is the classic way to watch a flight get tight.</p>
+        <h2>Refund and reschedule rules decide what you buy early</h2>
+        <p>The page highlights <strong>Easy refund and reschedule</strong>, and this is the feature that should shape the order of your bookings. Anything flexible can be bought early and changed later; anything rigid should be bought once you are sure. Read the specific rule on the specific product rather than the general promise, because a refundable hotel and a non-refundable attraction can sit side by side in the same itinerary. A cheap, non-refundable rate is a bet that your dates will not move.</p>
+        <h2>App-only deals and where the saving actually is</h2>
+        <p>The <strong>App-only deals</strong> block exists because the app is where the company wants the repeat booking. If you are going to book several items, install the app and compare the same product there before you pay on the web. Do not, however, let a small app discount change your choice of hotel or date: a discount on the wrong booking is a cost. And keep <strong>Instant notifications et alerts</strong> on only for the trips that matter, or the alerts become noise you ignore.</p>
+        <h2>Cruises are a different product wearing the same interface</h2>
+        <p>The <strong>Cruises</strong> entry sits alongside flights and hotels, but it is not a component you assemble: it is a package with its own deposit, cancellation ladder and final payment date. If a cruise is the point of the trip, book it first and build the flights around the departure port, not the other way round. If a cruise is an add-on, be aware that the deposit rules are usually stricter than anything else in the basket, so leave it until the rest of the trip is fixed.</p>
+        <h2>The sequence that avoids rebooking</h2>
+        <ul>
+            <li>Confirm flights and read back the arrival time before anything else.</li>
+            <li>Book timed attractions only for days you are certainly in that city.</li>
+            <li>Put a theme park on a full day, never on arrival or departure day.</li>
+            <li>Check the refund rule on each product, not the general policy page.</li>
+            <li>Compare the same product in the app before paying on the web.</li>
+            <li>Leave one afternoon empty per trip for the thing you discover there.</li>
+        </ul>
+        <blockquote><p>Book in order of rigidity: flights, then timed entries, then stays, then everything you can change without a fee.</p></blockquote>
+        <h2>Multi-city trips and the mistake to avoid</h2>
+        <p>Pages like <strong>Rediscover yourself in Asia and beyond</strong> and <strong>Stay cozy in these most-loved destinations</strong> invite you to build a route from several cities at once. The mistake is buying all the attraction tickets before the internal transport is settled. Fix the city order, then the intercity legs, then the attractions in each city. On a two-city trip this matters less; on a four-city trip it is the difference between a holiday and a logistics exercise.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/06f0DYO_bbDIaM3OAxpPVH4XxCSYkxRM8pcnswU4AxqnLX5i7fIFEreOLNxXo3G8NtrAFkd7w17baykInU8NkdDOogvEuJmc5fXZtU3J1DA_c_c?url=https%3A%2F%2Fwww.traveloka.com%2Fen-au" target="_blank" rel="sponsored nofollow noopener">Plan with Traveloka</a></p>
+        </div>
+        <p>In short: flights first, timed entries second, stays and open-gate attractions once the shape of the trip is clear, and cruises before flights if the cruise is the reason you are going. Prices, availability and refund rules change, so the terms shown at checkout on the day you book are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Traveloka 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/06f0DYO_bbDIaM3OAxpPVH4XxCSYkxRM8pcnswU4AxqnLX5i7fIFEreOLNxXo3G8NtrAFkd7w17baykInU8NkdDOogvEuJmc5fXZtU3J1DA_c_c?url=https%3A%2F%2Fwww.traveloka.com%2Fen-au" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

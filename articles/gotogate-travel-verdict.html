@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gotogate : réserver un vol sans mauvaise surprise | The Daily Verdict</title>
+    <meta name="description" content="Aller-retour, multi-city, billet flexible, garantie annulation : comment lire les options de Gotogate, gérer sa réservation et éviter les frais inutiles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Travel &middot; Guide</span>
+    <h1>Gotogate : réserver un vol sans mauvaise surprise</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Aug 9, 2026 &middot; 8 min read</div>
+        <p>Une recherche de vol donne rarement un seul prix : elle donne une liste de billets qui se ressemblent et qui ne se valent pas. Ce qui les sépare n'apparaît pas dans le tarif affiché, mais dans ce qui se passe après le paiement — la possibilité de changer une date, d'annuler, d'ajouter un bagage ou de parler à quelqu'un. Gotogate se présente comme un comparateur de vols, avec une promesse simple : « volez malin, réservez maintenant ». La bonne façon de s'en servir n'est donc pas de chercher le prix le plus bas, mais de décider d'abord de quel type de voyage vous achetez.</p>
+        <h2>Un comparateur ne choisit pas à votre place</h2>
+        <p>Le site affiche plus de 20 ans d'expérience et revendique 40 millions de passagers par an : ce sont des arguments de volume, pas de qualité de service. Un comparateur agrège des offres de compagnies différentes, et la fiche de chaque vol renvoie à des conditions qui ne sont pas les mêmes d'une compagnie à l'autre. Deux billets au même prix peuvent donc avoir des règles de modification, de bagage et de remboursement opposées. La première chose à faire est de comparer ces règles, pas les prix : un billet à 20 euros de moins qui interdit le changement coûte plus cher si votre projet bouge.</p>
+        <h2>Aller-retour, aller simple, multi-city : la première décision</h2>
+        <p>Le formulaire de recherche propose trois types de voyage. Ce choix structure tout le reste, avant même la question du prix.</p>
+        <table>
+            <thead><tr><th>Type de trajet</th><th>Ce qu'il permet</th><th>Quand il est pertinent</th><th>Le point à vérifier</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Aller-retour</td><td>Deux vols liés dans un même dossier</td><td>Date de retour connue et stable</td><td>Les conditions de modification du retour, qui peuvent différer de celles de l'aller</td></tr>
+            <tr>
+            <td>Aller simple</td><td>Un seul vol, sans retour associé</td><td>Retour par un autre moyen ou date encore ouverte</td><td>Le prix relatif par rapport à un aller-retour, souvent plus avantageux</td></tr>
+            <tr>
+            <td>Multi-city</td><td>Plusieurs segments dans une seule réservation</td><td>Trois villes ou plus dans le même voyage</td><td>Chaque escale ajoute un risque : vérifier les temps de correspondance</td></tr>
+            <tr>
+            <td>Billet flexible</td><td>Modification possible selon les conditions du tarif</td><td>Dates incertaines, déplacement professionnel</td><td>Le surcoût du flexible comparé au prix d'un changement à l'unité</td></tr>
+            <tr>
+            <td>Garantie annulation</td><td>Remboursement en cas d'annulation</td><td>Projet susceptible d'être abandonné</td><td>Ce qui est réellement couvert et sous quel délai</td></tr>
+            <tr>
+            <td>Compensation carbone</td><td>Contribution à des projets climatiques</td><td>Vol fréquent, démarche volontaire</td><td>C'est un geste complémentaire, pas une réduction des émissions du vol</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/1a5eEn9ShIYwE62hn93PNVPq9xv6YiqkEerZ8xU1UXl0LLOonwXoAAFYmYY_bNW_bW_bypIgey6eV2yDP0kk0WNGbmPibY_aNfykQqvbHfw8Ww_c_c?url=https%3A%2F%2Fwww.gotogate.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gotogate</a>.</p>
+        <p>La dernière colonne est la seule qui compte au moment de payer. Une réservation multi-city moins chère à l'achat peut coûter très cher si une correspondance de 55 minutes saute : le billet n'est qu'une partie du voyage, la chaîne des segments est l'autre.</p>
+        <h2>La flexibilité à la demande : ce que vous achetez vraiment</h2>
+        <p>La page met en avant une « flexibilité à la demande » : billet flexible, garantie annulation, protection du vol, planification libre. Ces options ne sont pas des assurances gratuites, ce sont des produits qui s'ajoutent au tarif de base. La question n'est pas « est-ce que je veux être flexible » — tout le monde veut l'être — mais « combien de fois par an est-ce que j'annule ou décale réellement un vol ». Si la réponse est jamais, l'option est un surcoût pur. Si la réponse est deux ou trois fois, elle se rentabilise souvent dès le premier changement, à condition de lire ce que couvre la garantie annulation : un remboursement partiel et un remboursement complet ne sont pas la même chose.</p>
+        <h2>« Facile à gérer » : le dossier après le paiement</h2>
+        <p>C'est la partie la plus utile du service et la moins regardée avant l'achat. L'espace « Mes réservations » permet de gérer le voyage, d'ajouter des services, de consulter les informations sur les vols et de suivre les mises à jour de remboursement. Concrètement, cela veut dire qu'il faut créer un compte ou conserver le lien de connexion, et vérifier que l'adresse e-mail saisie à la commande est celle que vous consultez vraiment. Une réservation introuvable dans l'espace client est le premier signe qu'il y a un problème de saisie — et il vaut mieux le découvrir trois semaines avant le départ qu'au comptoir.</p>
+        <h2>L'application et la compensation carbone</h2>
+        <p>L'application Gotogate est présentée comme le canal des offres exclusives et de la gestion simplifiée du voyage. Une application n'améliore pas un billet, mais elle change deux choses : l'accès aux notifications de la compagnie et la rapidité pour retrouver un dossier en déplacement. Pour la compensation, le site propose de soutenir des projets écologiques via GoClimate ou d'opter pour un carburant aéronautique plus responsable avec SkyNRG. C'est un choix volontaire, facturé en plus, qui ne modifie ni l'itinéraire ni les conditions du billet : à traiter comme un don, pas comme une option de voyage. Et comme tout don, il se décide une fois le billet choisi, pas avant : commencer par la compensation pour finir sur un vol mal daté serait une erreur d'ordre.</p>
+        <h2>Six vérifications avant de payer</h2>
+        <ul>
+            <li>Relire le type de trajet : un multi-city mal saisi coûte plus cher qu'un aller-retour correct.</li>
+            <li>Comparer les conditions de modification, pas seulement le prix affiché.</li>
+            <li>Vérifier ce que la garantie annulation couvre réellement.</li>
+            <li>Contrôler l'orthographe des noms et des dates : une correction après émission est souvent payante.</li>
+            <li>S'assurer que l'e-mail de la réservation est accessible pendant le voyage.</li>
+            <li>Décider de la compensation carbone en connaissance de cause : c'est un supplément volontaire.</li>
+        </ul>
+        <h2>Les erreurs qui coûtent le plus</h2>
+        <p>La première est d'acheter un billet non modifiable pour un voyage dont la date n'est pas certaine. La deuxième est de prendre l'option flexible par réflexe, sans jamais comparer son prix à celui d'un changement ponctuel. La troisième est de réserver un multi-city avec des escales trop courtes pour économiser quelques euros. La quatrième est de ne pas vérifier le nom sur le billet : c'est l'erreur la plus banale et la plus difficile à corriger. Enfin, gardez en tête que les prix et les disponibilités changent en permanence : ce que vous voyez à l'écran n'est valable qu'au moment où vous payez.</p>
+        <blockquote><p>Le billet le moins cher n'est pas celui qui coûte le moins : c'est celui dont les conditions correspondent au voyage que vous ferez vraiment.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/1a5eEn9ShIYwE62hn93PNVPq9xv6YiqkEerZ8xU1UXl0LLOonwXoAAFYmYY_bNW_bW_bypIgey6eV2yDP0kk0WNGbmPibY_aNfykQqvbHfw8Ww_c_c?url=https%3A%2F%2Fwww.gotogate.com%2F" target="_blank" rel="sponsored nofollow noopener">Rechercher un vol sur Gotogate</a></p>
+        </div>
+        <p>Commencez par le trajet, puis les conditions, puis le prix — dans cet ordre. Un aller-retour bien choisi bat presque toujours un multi-city bricolé, et une option de flexibilité comprise vaut mieux qu'une option achetée par peur. Les tarifs et les services affichés évoluent : vérifiez la fiche du vol au moment de commander.</p>
+        <p style="font-size:13px;color:#888;">Gotogate 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1a5eEn9ShIYwE62hn93PNVPq9xv6YiqkEerZ8xU1UXl0LLOonwXoAAFYmYY_bNW_bW_bypIgey6eV2yDP0kk0WNGbmPibY_aNfykQqvbHfw8Ww_c_c?url=https%3A%2F%2Fwww.gotogate.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Hanes Place: Pick Basics by Occasion, Then by Size | The Daily Verdict</title>
+    <meta name="description" content="Bras, underwear and socks are bought by occasion and measurement, not by discount. The order that works: occasion, silhouette, size, then quantity.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lingerie &middot; Guide</span>
+    <h1>One Hanes Place: Pick Basics by Occasion, Then by Size</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Jun 6, 2026 &middot; 8 min read</div>
+        <p>The useful thing about <strong>One Hanes Place</strong> is that it sells the clothes nobody photographs well and everybody needs: bras, underwear, hosiery, sleepwear, sweats. That changes the shopping method. You are not looking for the piece that stands out; you are looking for the piece that survives a wash cycle and a twelve-hour day. The order that works is occasion, then silhouette, then size, then quantity — and most baskets get those four the wrong way round.</p>
+        <h2>Occasion First, Silhouette Second</h2>
+        <p>The site sorts bras by silhouette — wirefree, minimizer, underwire, front close, t-shirt, strapless — under a heading that says exactly that. It is a convenient way to browse and a poor way to buy, because the silhouette is the answer and the occasion is the question. A work week under a fitted shirt asks for something different from a weekend under a t-shirt, and a dress with a low back asks for something different again. Name the four occasions you actually dress for before you name a single style, and the range shrinks from a wall to a shortlist.</p>
+        <h2>A Basics List by Occasion</h2>
+        <p>The table is the short version: what to buy for the week you actually live, and the size note that decides whether it works. Prices on the category pages are the ones that count; they move with the offers.</p>
+        <table>
+            <thead><tr><th>Occasion</th><th>What to buy</th><th>Size and fit note</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Work week under a shirt</td><td>A smooth t-shirt bra in a neutral, plus a second in the tone that matches your skin rather than the shirt</td><td>Band first, cup second. A band that rides up at the back is too big, not too small</td></tr>
+            <tr>
+            <td>Long days on your feet</td><td>Wirefree support with wide straps and a band that sits level</td><td>Wirefree is not the same as unsupported; judge the underband, not the padding</td></tr>
+            <tr>
+            <td>Full bust, buttoned shirts</td><td>A minimizer cut</td><td>Minimizers run generous in the cup, so the same letter can fit differently from your usual bra</td></tr>
+            <tr>
+            <td>Low back, strapless, one shoulder</td><td>A convertible or strapless bra you have worn for an hour before the event</td><td>Strapless sizing is tighter in the band by design. Do not size the band down to get hold</td></tr>
+            <tr>
+            <td>Everyday underwear</td><td>Five to seven pairs in a fabric you have already washed once</td><td>Go by the hip measurement, not the label; a leg opening that digs means one size up</td></tr>
+            <tr>
+            <td>Evenings in, cold mornings</td><td>Sleepwear, sweats and comfywear in one colour family</td><td>The categories where sizing up is safe and shrinking is not</td></tr>
+            <tr>
+            <td>Hosiery and socks</td><td>One opaque pair, one sheer, one cushioned sock</td><td>Height matters as much as shoe size, and a sock sized only by shoe will slide</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/cac4r7wmyOCCte0bu8W4qpyhYjjJzQxQB2oYsJy8Fn1YMYHmUnTmlrWje86Y_aGIFz6DzDEBIXS_bGpH_aWjV9dlXsUM9PgXBrYu3NthbjxJQ_c_c?url=https%3A%2F%2Fonehanesplace.com" target="_blank" rel="sponsored nofollow noopener">Shop One Hanes Place</a>.</p>
+        <h2>Size: The Four Measurements That Decide</h2>
+        <p>Four numbers do nearly all the work: underbust, full bust, natural waist and hip at the widest point. Measure the underbust snug, the bust without a padded bra, the waist at its narrowest without holding your breath, and the hip over the fullest part with your feet together. The difference between underbust and bust gives the cup; the underbust alone gives the band. Two rules follow, and both are counterintuitive. A band that rides up is too big, so the fix is a smaller number with a larger letter, not a smaller letter. And a band that leaves marks but sits level is usually the right size, because the band does the holding and the straps only assist.</p>
+        <p>Then comes the question of when to size up, and the answer differs by category. Underwear: if the leg opening digs or the waistband rolls, one size up is almost always right, since a rolling waistband is a fit problem rather than a laundry problem. Bras: never size up in the band to fix a cup that gapes; a gaping cup over a snug band is a shape mismatch, and a different cut fixes it. Sleepwear and sweats: sizing up is the safer mistake, especially in cotton that will shrink once. Hosiery: read the height range, not just the shoe size, because a pair that fits one body will strain on the next.</p>
+        <h2>Reading the Offer Pages Without Overbuying</h2>
+        <p>The homepage runs bras from $19.99 and a clearance section advertised at up to 60% off, and those two numbers are exactly why basics orders go wrong. A discount on a size you have never tested is not a saving; it is a return waiting to be packed. The discipline is unglamorous: buy one of a new style at full price, wash it, wear it for a day, and only then buy the other four in the sale. What makes the offers worth using is that basics are repeat purchases. A bra you already own and like, in a size you have confirmed, at <strong>60% off</strong>, is the best order this site can give you.</p>
+        <h2>What to Skip</h2>
+        <ul>
+            <li>A multi-buy of a style you have never worn. Volume deals are for replenishment, not for experiments; the return postage undoes the saving.</li>
+            <li>A whole drawer in one order. Buy three, wash them four times, then buy the rest — the fabric after four washes says more than the description does.</li>
+            <li>Shapewear one size down. Control comes from how the garment is built, not from compressing yourself into a smaller letter.</li>
+            <li>Strapless bought the day before the event. The one piece that fails in public is the one that never had a trial hour at home.</li>
+            <li>A colour you love in a fabric you have not touched. Neutral first, colour second, once the fit has been proven at home.</li>
+        </ul>
+        <h2>A Week's Worth in One Order</h2>
+        <p>A first order that covers a normal week looks like this: two bras of the same style in two colours, five to seven pairs of underwear, one pair of socks for each day you actually leave the house, and one set of sleepwear. That is a basket with a purpose rather than a basket with a discount. Add the strapless or the minimizer when an occasion names it, and add the sweats when the season does. The site files the rest under everyday essentials and a line about active days to calm evenings, which is a fair summary of what these categories are for: not fashion, but the layer that makes the rest of the wardrobe wearable.</p>
+        <blockquote><p>A basic is not the cheap version of something better. It is the thing you wear most often, which makes it the worst possible place to save two dollars on a guess.</p></blockquote>
+        <h2>Restock, Do Not Re-Shop</h2>
+        <p>Once a style works, the cheapest habit is to stop shopping and start restocking. Keep the size, the style and the colour in a note on your phone, and buy the same thing when it wears out, in the sale if the sale happens to coincide. These categories reward that approach because they do not change much from season to season: a bra that fits this year fits next year unless the body has changed. And when it has changed, the tape measure comes out again rather than the old order, because reordering a size that no longer matches is how a drawer fills with things that almost work.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/cac4r7wmyOCCte0bu8W4qpyhYjjJzQxQB2oYsJy8Fn1YMYHmUnTmlrWje86Y_aGIFz6DzDEBIXS_bGpH_aWjV9dlXsUM9PgXBrYu3NthbjxJQ_c_c?url=https%3A%2F%2Fonehanesplace.com" target="_blank" rel="sponsored nofollow noopener">Shop One Hanes Place</a></p>
+        </div>
+        <p>Start with the occasions that fill your week, buy one of each in the size the tape measure gives you, and let the second purchase be a repeat rather than a guess. The offers will still be there next month, and so will the sizes — which is more than can be said for a strapless bra bought in a hurry the night before a wedding.</p>
+        <p style="font-size:13px;color:#888;">One Hanes Place 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/cac4r7wmyOCCte0bu8W4qpyhYjjJzQxQB2oYsJy8Fn1YMYHmUnTmlrWje86Y_aGIFz6DzDEBIXS_bGpH_aWjV9dlXsUM9PgXBrYu3NthbjxJQ_c_c?url=https%3A%2F%2Fonehanesplace.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

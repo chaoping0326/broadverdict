@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootballTime: výživa pro fotbalisty podle zápasového dne | The Daily Verdict</title>
+    <meta name="description" content="Jak nakupovat ve FootballTime: tři fáze zápasového dne, kdy se vyplatí balíček Výkon & Regenerace, proč dětem patří jiný regál a na co se ptát před objednávkou.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>FootballTime: výživa pro fotbalisty podle zápasového dne</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Aug 23, 2026 &middot; 8 min read</div>
+        <p>Většina fotbalistů řeší výživu ve chvíli, kdy už je unavená. Kupují se tehdy prášky na energii, minerálky a něco na klouby, často v jednom nákupu a bez ladu. FootballTime jde na věc z druhé strany: nabízí doplňky rozdělené podle toho, co se na hřišti skutečně děje, tedy před zápasem, po zápase a v běžném tréninkovém týdnu. Kdo si tenhle rytmus osvojí, přestane kupovat náhodné krabice.</p>
+        <p>Obchod sám sebe nazývá klubem dominantních fotbalistů a na titulní stránce stojí, že jde o <strong>prémiové doplňky na míru fotbalistům všech úrovní</strong>. To je užitečné vodítko: sortiment není postavený na kulturistice ani na běžeckých maratonech, ale na opakovaný výkon v 90 minutách.</p>
+        <h2>Tři fáze zápasového dne</h2>
+        <p>Nejjednodušší způsob, jak se v nabídce vyznat, je rozdělit ji na tři fáze. Před zápasem jde o soustředění a nastartování, po zápase o regeneraci a ve zbytku týdne o běžný příjem, který drží tělo v provozu. Produkty v obchodě tuhle logiku kopírují, takže se vyplatí nakupovat po fázích a ne po jednotlivých krabičkách.</p>
+        <table>
+            <thead><tr><th>Fáze</th><th>Produkt v obchodě</th><th>Cena</th><th>Kdy ho řešit</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Před zápasem</td><td>Nakopni se PŘED ZÁPASEM</td><td>690 Kč</td><td>Dopoledne v den zápasu</td></tr>
+            <tr>
+            <td>Po zápase</td><td>Zregeneruj PO ZÁPASE</td><td>690 Kč</td><td>Do hodiny po posledním hvizdu</td></tr>
+            <tr>
+            <td>Celý den</td><td>Balíček Výkon & Regenerace</td><td>1 249 Kč (původně 1 380 Kč)</td><td>Když chceš obě fáze najednou</td></tr>
+            <tr>
+            <td>Děti</td><td>Omega 3 olej pro děti</td><td>Podle stránky produktu</td><td>Denně, dlouhodobě</td></tr>
+            <tr>
+            <td>Děti před zápasem</td><td>GG Zápasovka pro děti</td><td>Podle stránky produktu</td><td>V den zápasu nebo tréninku</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/92ceyj7HjyMESDqPJFdT_bFZ5kDjjgbjmh2k69GKjlJTpYZ58FQ4FMS4OK_b68LF8hC6raTueM1b3yDRejcinxutHzO4V_bM9JI5EMtyQFCrg_c_c?url=https%3A%2F%2Fwww.footballtime.cz%2F" target="_blank" rel="sponsored nofollow noopener">Shop Footballtime</a>.</p>
+        <p>U prvních dvou řádků si všimni jedné věci: jde o dvě samostatné krabice za stejnou cenu. To není náhoda ani marketingový trik, je to pozvánka k tomu, abys začal jednou z nich a druhou dokoupil, až budeš vědět, že ti sedí. Chuť a snášenlivost jsou u doplňků důležitější než složení na etiketě.</p>
+        <h2>Balíček, nebo dva singly</h2>
+        <p>Aritmetika je tady rychlá. Dva singly stojí dohromady 1 380 Kč, balíček <strong>Výkon & Regenerace</strong> je za 1 249 Kč. Rozdíl 131 Kč je reálná úspora, ale jen pro toho, kdo opravdu využije obě poloviny. Kdo potřebuje jen regeneraci, ten na balíčku prodělá, protože zaplatí i za fázi, kterou odloží do šuplíku. Kupovat balíček „do zásoby“ je nejčastější chyba, kterou u tohoto typu obchodu vidím.</p>
+        <ul>
+            <li>Nekupuj balíček, dokud jsi nevyzkoušel jeden samostatný produkt.</li>
+            <li>Nekombinuj dva prostředky ze stejné fáze ve stejný den.</li>
+            <li>Nekupuj dětské varianty „pro jistotu“, dávkování je jiné než u dospělých.</li>
+            <li>Neobjednávej tři balíčky před prvním zápasem, kdy ještě nevíš, co ti sedne.</li>
+            <li>Nespoléhej na to, že doplněk nahradí jídlo a spánek.</li>
+        </ul>
+        <p>U balíčku je ještě jedna praktická výhoda, kterou oceníš až po pár týdnech: přichází jako jeden celek, takže nemusíš hlídat, jestli ti doma nechybí právě ta druhá půlka. Na druhou stranu je to závazek. Pokud se rozhoduješ poprvé, ber to jako ochutnávku dvou produktů za cenu nižší než jejich součet, a ne jako roční zásobu.</p>
+        <blockquote><p>Doplněk, který si vezmeš dvakrát a pak zapomeneš, je dražší než ten, který bereš každý týden.</p></blockquote>
+        <h2>Děti mají vlastní regál</h2>
+        <p>Samostatnou kapitolou jsou dětské produkty. <strong>Omega 3 olej pro děti</strong> je určený k dlouhodobému každodennímu užívání, zatímco <strong>GG Zápasovka pro děti</strong> je stavěná na den zápasu nebo tréninku. U dětí platí dvojnásob, že se má začínat jedním produktem a přidávat až po tom, co dítě i rodič vědí, že ho snese. Rozdíl mezi dospělou a dětskou dávkou není kosmetický, a proto se u dětských položek vždycky dívej na stránku konkrétního produktu, ne na obecné doporučení v článku.</p>
+        <h2>Kolik toho za sezónu skutečně spotřebuješ</h2>
+        <p>Spočítej si sezónu dřív, než otevřeš košík: podzimní část, zimní příprava a jarní část. Pokud hraješ soutěž, je to zhruba třicet zápasů plus tréninky, a to je úplně jiné číslo než jeden balíček. Počet dávek na etiketě ti prozradí, na kolik zápasů jeden produkt vydrží, a právě tam se láme rozhodnutí mezi balíčkem a dvěma singly. Kdo hraje jednou za čtrnáct dní, ten balíček nespotřebuje dřív, než mu vyprší trvanlivost.</p>
+        <p>Druhá věc, kterou obchod neřeší za tebe, je načasování. Předzápasový prostředek má smysl brát v den zápasu, ne každý den, a regenerační prostředek patří do hodiny po výkonu. Když si tyhle dva časy zapíšeš do kalendáře, zjistíš, že potřebuješ menší množství, než jsi čekal. A když zjistíš, že ti jedna dávka nestačí, je to signál přidat jídlo a spánek, ne druhý produkt.</p>
+        <p>U balíčku se vyplatí dívat se na cenu za dávku, ne na cenu za krabici. 1 249 Kč zní jako velká částka, ale pokud balíček pokrývá obě fáze, je to nejnižší cena za dvě fáze, kterou obchod nabízí, a jediné srovnání, které má u sportovní výživy smysl. Krabice, která zůstane do jara nedotčená, je vždycky dražší než ta, ze které se bere každý týden. A pokud balíček nesedne, garance spokojenosti platí i na něj, takže riziko je menší než u tří samostatných nákupů.</p>
+        <h2>Doprava, vrácení a důvěra</h2>
+        <p>Obchod slibuje <strong>rychlé doručení</strong>, obvykle do dvou až tří dnů od objednání, a k tomu <strong>garanci spokojenosti</strong>: pokud produkt nesedne, peníze se vracejí. Právě proto dává smysl zkoušet jednu krabici po druhé. Vrátit jeden produkt je jednoduché, vrátit balíček, ze kterého je půlka pryč, už tak jednoduché není.</p>
+        <p>Na stránce najdeš i <strong>hodnocení obchodu</strong> a u produktů průměrné známky, například 4,6 z 5 u předzápasového prostředku a 5,0 u balíčku. Ber je jako orientaci, ne jako důkaz. U sportovní výživy platí, že hodnocení vzniká brzy po nákupu, zatímco skutečný přínos poznáš po šesti týdnech pravidelného užívání.</p>
+        <h2>Než klikneš na objednat</h2>
+        <p>Projdi si zápasový kalendář na nejbližší měsíc a napiš si, kolik zápasů skutečně odehraješ. Pak spočítej, kolik dávek to je. Teprve potom vybírej mezi samostatnými produkty a balíčkem. Nový odběratel navíc dostane po potvrzení e-mailu slevový kód 100 Kč, což je slušný důvod dokončit registraci před první objednávkou a ne po ní.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/92ceyj7HjyMESDqPJFdT_bFZ5kDjjgbjmh2k69GKjlJTpYZ58FQ4FMS4OK_b68LF8hC6raTueM1b3yDRejcinxutHzO4V_bM9JI5EMtyQFCrg_c_c?url=https%3A%2F%2Fwww.footballtime.cz%2F" target="_blank" rel="sponsored nofollow noopener">Nakupovat ve FootballTime</a></p>
+        </div>
+        <p>Shrnutí je krátké: začni fází, kterou opravdu potřebuješ, kup jeden produkt, vyzkoušej ho v ostrém zápase a teprve pak zvažuj balíček. Výživa pro fotbalisty není o tom mít doma všechno, ale o tom mít po ruce to, co v daný den skutečně použiješ.</p>
+        <p style="font-size:13px;color:#888;">Footballtime 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/92ceyj7HjyMESDqPJFdT_bFZ5kDjjgbjmh2k69GKjlJTpYZ58FQ4FMS4OK_b68LF8hC6raTueM1b3yDRejcinxutHzO4V_bM9JI5EMtyQFCrg_c_c?url=https%3A%2F%2Fwww.footballtime.cz%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

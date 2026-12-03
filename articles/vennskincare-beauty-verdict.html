@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENN Skincare: Which Bottle Replaces the Whole Routine | The Daily Verdict</title>
+    <meta name="description" content="VENN prices from $35 to $350. Sort the shelf into single jobs, one all-in-one and tools, then decide what your routine actually needs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Beauty &middot; Guide</span>
+    <h1>VENN Skincare: Which Bottle Replaces the Whole Routine</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Mar 28, 2026 &middot; 8 min read</div>
+        <p>Two numbers on the same page explain how to shop VENN: an Advanced Regenerative Hyaluronic Lip Serum at $35 and a limited-edition Celadon Gua Sha at $350, of which five hundred exist. Between them sit a booster that starts at $39, a liquid shot at $95, a retinal serum at $155 and an all-in-one concentrate at $210. That spread is not a range to work through from the bottom; it is a set of different jobs, and a routine usually needs two of them, not six. The brand's own line — rooted in science, activated by nature, tailored to modern life — reads as an argument for fewer, better-chosen steps.</p>
+        <h2>Three Tiers, Three Different Buyers</h2>
+        <p>The shelf divides cleanly. Single-job products do one thing and ask to be combined: the lip serum, the Active Liquid Shot 0.1, the Compound K Hyaluronic Booster that comes in two sizes from $39. The all-in-one tier replaces a routine in a single bottle: the Age-Reversing All-In-One Concentrate at $210. The third tier is tools and hair — the gua sha, the Synbiotic Polyamine Shampoo at $60 — which are not skincare steps at all. Decide which tier you are shopping in before you compare prices, because a $35 lip serum and a $350 tool are not alternatives to each other.</p>
+        <h2>The Concentrate Is a Decision About Time</h2>
+        <p>The All-In-One Concentrate is the most consequential item on the page, and the reason is not the price. It is the promise of one step where a routine would otherwise have four. If you know you will not layer three products on a Tuesday night, the $210 bottle is cheaper than three $95 bottles that sit half-used at the back of a shelf. If you already enjoy layering, the same bottle is an expensive way to duplicate what you own. Buy it because of the habit you have, not the habit you intend to build.</p>
+        <h2>Retinal and the Booster Do Different Work</h2>
+        <p>The Retinal Infusion MLV5 Serum at $155 and the Compound K booster from $39 are often put in the same basket and should not be. One is the active slot of an evening routine, the other is hydration support, and buying both in the same month removes any chance of knowing which one your skin responded to. Introduce one, use it for a few weeks, then decide. The lip serum at $35 is the cheapest way to test how the formulas feel on your skin before you commit to the $155 step.</p>
+        <table>
+            <thead><tr><th>Job</th><th>Product</th><th>Price</th><th>Who it suits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Lip care</td><td>Advanced Regenerative Hyaluronic Lip Serum</td><td>$35</td><td>A first order, and the lowest-risk test</td></tr>
+            <tr>
+            <td>Hydration</td><td>Age-Response Compound K Hyaluronic Booster</td><td>from $39, two sizes</td><td>Anyone who wants one hydrating step</td></tr>
+            <tr>
+            <td>Active step</td><td>Active Liquid Shot 0.1</td><td>$95</td><td>One targeted product, used nightly</td></tr>
+            <tr>
+            <td>Active step</td><td>Retinal Infusion MLV5 Serum</td><td>$155</td><td>The anti-ageing slot in a routine</td></tr>
+            <tr>
+            <td>Whole routine</td><td>Age-Reversing All-In-One Concentrate</td><td>$210</td><td>Anyone who will not layer four steps</td></tr>
+            <tr>
+            <td>Scalp</td><td>Synbiotic Polyamine Shampoo</td><td>$60</td><td>Hair and scalp, not the face</td></tr>
+            <tr>
+            <td>Tool</td><td>Celadon Gua Sha, edition of 500</td><td>$350</td><td>A collector, not a beginner</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/bd1ft_b_arWEpHllmZ_bQbMwbXzlbTYP5ufau9ob7T9pJL5qknOJrMYZMiGiW10ZeuhiZ9lQC1JB2Z3mrzlCPuhKh9COtv_aof6lE_bLQXeEQ9w_c_c?url=https%3A%2F%2Fwww.vennskincare.com" target="_blank" rel="sponsored nofollow noopener">Shop Vennskincare</a>.</p>
+        <p>The table is a map of jobs rather than a ranking. Two rows from the top half make a routine; the bottom two rows are the ones that turn a routine into a collection, and a collection is a different hobby with a different budget.</p>
+        <h2>A Layering Order That Survives a Busy Week</h2>
+        <ul>
+            <li>Cleanse first, and let the skin dry before anything active goes on.</li>
+            <li>Thinnest texture first, richest last; a serum under a concentrate, never the reverse.</li>
+            <li>One new product at a time, and give it a few weeks before adding the next.</li>
+            <li>Keep the active step for the evening if your skin is reactive, and use it less often to start.</li>
+            <li>Use the lip serum last, on top of everything, because it is the step you will reapply.</li>
+            <li>Leave the tool until the routine is stable; a gua sha adds nothing to a shelf of unused bottles.</li>
+        </ul>
+        <h2>The 15% Code Changes the Arithmetic</h2>
+        <p>Newsletter subscribers get 15% off a first purchase with the code the confirmation page shows, and express shipping is free. On the $210 concentrate that is $31.50 off, which is nearly the price of the booster; on the $155 retinal it is $23.25. The discount therefore rewards buying the one item you were hesitating over rather than spreading it across three cheap ones, and it makes the all-in-one tier far easier to justify than its list price suggests. Read the code off the page rather than trusting a screenshot, since the offer terms are stated there.</p>
+        <h2>What Not to Buy on a First Order</h2>
+        <p>The gua sha is the obvious skip. An edition of five hundred is a collectible with a skincare shape, and $350 buys the concentrate and the lip serum together with change. Skip the shampoo unless the problem is the scalp, because it is a different category wearing the same label. Skip the larger size of the booster until you know you like it, and skip buying the retinal and the concentrate in the same order; they compete for the same slot in the evening, and one of them will lose.</p>
+        <h2>A Three-Item Order Worth Placing</h2>
+        <p>Lip serum, booster in the smaller size, and the all-in-one concentrate covers lips, hydration and the main step for a little over $280 before the code. The alternative — retinal instead of the concentrate — is a lighter, more active-led order for anyone already comfortable with a routine. Both are coherent; mixing the two into a five-item basket is what produces the shelf of half-used bottles. Choose the version that matches the number of steps you will genuinely do on a weeknight.</p>
+        <blockquote><p>Buy the tier that matches your habits: one all-in-one, or two single jobs — never five products and a plan you will not follow.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Sort the page into single jobs, the all-in-one and the tools. If you will layer, take the lip serum, the booster and either the retinal or the liquid shot. If you will not, take the concentrate and stop there. Use the 15% newsletter code on the item you were unsure about, keep the shampoo out unless the scalp is the issue, and leave the limited-edition tool until the routine itself has survived a season.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/bd1ft_b_arWEpHllmZ_bQbMwbXzlbTYP5ufau9ob7T9pJL5qknOJrMYZMiGiW10ZeuhiZ9lQC1JB2Z3mrzlCPuhKh9COtv_aof6lE_bLQXeEQ9w_c_c?url=https%3A%2F%2Fwww.vennskincare.com" target="_blank" rel="sponsored nofollow noopener">Shop VENN Skincare</a></p>
+        </div>
+        <p>Prices, sizes and the current welcome offer are stated per product on the page, and the edition sizes are limited, so confirm the detail before you check out.</p>
+        <p style="font-size:13px;color:#888;">Vennskincare 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/bd1ft_b_arWEpHllmZ_bQbMwbXzlbTYP5ufau9ob7T9pJL5qknOJrMYZMiGiW10ZeuhiZ9lQC1JB2Z3mrzlCPuhKh9COtv_aof6lE_bLQXeEQ9w_c_c?url=https%3A%2F%2Fwww.vennskincare.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

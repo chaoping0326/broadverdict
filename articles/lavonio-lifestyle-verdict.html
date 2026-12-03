@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavonio.be: één winkelwagen voor het hele huishouden | The Daily Verdict</title>
+    <meta name="description" content="Hoe je bij Lavonio.be één bestelling samenstelt voor huishouden, beauty en snacks, wanneer een voordeelverpakking loont en wat je beter laat staan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>Lavonio.be: één winkelwagen voor het hele huishouden</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Apr 13, 2026 &middot; 8 min read</div>
+        <p>De meeste mensen vullen een webwinkel met losse ingevingen: een aanbieding hier, een product dat bijna op is daar. Het resultaat is een bestelling die niets mist en toch niets oplost. Lavonio.be zet daar zelf een andere gedachte tegenover, met koppen als <em>Het hele huishouden in één winkelwagen</em> en <em>Vul je winkelwagen</em>. Die volgorde is bruikbaar: eerst bepalen wat je huishouden deze maand echt nodig heeft, daarna pas kijken wat er in de acties staat.</p>
+        <h2>Begin bij de winkelwagen, niet bij de actie</h2>
+        <p>De pagina opent met <em>Acties</em> en <em>Meest gezochte categorieën</em>, en dat is precies de verkeerde start als je iets nodig hebt. Een actie is alleen voordeel als het product toch al op je lijst stond. Schrijf daarom eerst de lijst en zoek daarna per regel. Wie in omgekeerde volgorde werkt, koopt een voorraad wasmiddel omdat het korting had, en ontdekt thuis dat er nog twee flessen staan. De site is groot genoeg om die fout mogelijk te maken; de lijst is het enige dat hem voorkomt.</p>
+        <h2>Drie afdelingen, drie verschillende aankopen</h2>
+        <p>Het assortiment valt uiteen in drie soorten die je niet op dezelfde manier koopt: huishoudelijke verbruiksgoederen, beauty en verzorging, en voeding met snacks. Verbruiksgoederen koop je in voorraad en op gewicht of aantal. Beauty koop je per stuk en op gevoel, want een crème die niet bevalt is weggegooid geld ook als hij in de aanbieding was. Voeding en snacks koop je klein en vaak, tenzij je zeker weet dat je het op krijgt.</p>
+        <table>
+            <thead><tr><th>Soort aankoop</th><th>Hoe vaak</th><th>Waar je op let</th><th>Wanneer je het overslaat</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Huishouden</td><td>Eens per maand of per kwartaal</td><td>Inhoud per verpakking en voorraad in de kast</td><td>Als je nog een halve fles hebt staan</td></tr>
+            <tr>
+            <td>Beauty en verzorging</td><td>Per stuk, wanneer het op is</td><td>Of je het product al kent</td><td>Bij een nieuw merk in een grote verpakking</td></tr>
+            <tr>
+            <td>Voeding en snacks</td><td>Klein en regelmatig</td><td>Houdbaarheid en of het gedeeld wordt</td><td>Bij een grootverpakking die je alleen eet</td></tr>
+            <tr>
+            <td>Seizoensselectie</td><td>Per seizoen</td><td>Of je het volgend jaar weer gebruikt</td><td>Als het alleen voor één gelegenheid is</td></tr>
+            <tr>
+            <td>Voordeelverpakking</td><td>Alleen bij vaste producten</td><td>Prijs per stuk en bergruimte</td><td>Als je het product nog moet uitproberen</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/3397dNZS3LQ9gRccN54ORGPR1MsTPvR8EkMnREERe6ujTbM7AGj1sTgSIlnrfqYfmTz0VuP_a8FaUntVAE38ZzAZVePFRQYe4tu50aXq0UQ_c_c?url=https%3A%2F%2Fwww.lavonio.be%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lavonio</a>.</p>
+        <p>Lees die tabel als een checklist en niet als een assortimentslijst. De vierde kolom is de belangrijkste: bijna elke miskoop in een webshop als deze komt uit een rij waar je die kolom hebt overgeslagen.</p>
+        <h2>Voordeelverpakkingen: rekenen met ruimte</h2>
+        <p>De pagina zet <em>Je favorieten in voordeelverpakkingen</em> bewust naast de losse producten. Dat is handig, maar de rekensom is niet alleen de prijs per stuk. Tel ook de plek mee: een pak dat niet in de kast past, wordt op de grond gezet en daarna vergeten. Reken verder met wat je huishouden werkelijk verbruikt in de periode dat het product houdbaar is. Bij wasmiddel en reinigers is dat zelden een probleem; bij verzorging met een beperkte houdbaarheid wel.</p>
+        <ul>
+            <li>Maak de lijst eerst en zoek daarna per regel, zodat een actie geen extra regel wordt.</li>
+            <li>Kijk bij elk voordeelpak naar de prijs per stuk of per liter, niet naar het bedrag onderaan.</li>
+            <li>Controleer of het product dat je al gebruikt ook in het voordeelpak zit; een onbekend product in groot formaat is een gok.</li>
+            <li>Bewaar de retourvoorwaarden bij de hand voordat je bestelt, want de pagina noemt een apart retour- en terugbetalingsbeleid.</li>
+        </ul>
+        <h2>Beauty koop je anders dan wasmiddel</h2>
+        <p><em>Onze beautyselectie</em> staat los van de huishoudelijke afdeling, en dat is terecht. Bij verzorging bepaalt de huid of iets werkt, niet de prijs. Koop daarom eerst één stuk, gebruik het een week en bestel pas daarna bij. De aanbiedingen in deze hoek zijn vaak bundels van twee of drie, en dat is precies het formaat dat je niet wilt als je het product nog niet kent. Voor een gezin met twee gebruikers is een bundel wel logisch, want dan is de kans groot dat het op gaat.</p>
+        <h2>De zoekbalk verslaat de categorieboom</h2>
+        <p>De site heeft een flinke categorieboom en een blok met <em>Meest gezochte categorieën</em>. Voor een grote bestelling is dat handig, voor een gerichte aanvulling is het traag. Wie weet welk product hij nodig heeft, typt de naam in de zoekbalk en is in twee klikken klaar. De categorieboom is er voor het geval je nog niet weet wat je wil, en dat is precies het geval waarin je het snelst te veel koopt. Gebruik de boom dus alleen als je iets nieuws zoekt, en de zoekbalk als je aanvult. Eén zoekopdracht per regel op je lijst is bovendien sneller dan scrollen, en je ziet meteen of iets niet in het assortiment zit.</p>
+        <h2>Seizoensselectie: één keer per jaar</h2>
+        <p><em>Onze selectie van het seizoen</em> is de afdeling waar de meeste spullen blijven staan. Seizoensdecoratie en geurkaarsen worden meestal één keer gebruikt en daarna opgeborgen, en tegen de tijd dat het seizoen terugkomt, is de helft kwijt. Koop daarom één doos die je bewust bewaart, in plaats van vier losse dingen die je elk jaar opnieuw koopt. Voor geur en sfeer geldt hetzelfde als voor voeding: klein beginnen en pas bijbestellen als je weet dat je het gebruikt.</p>
+        <h2>Levertijd en retour: eerst lezen, dan bestellen</h2>
+        <p>De site noemt een retour- en terugbetalingsbeleid en verwijst voor levering naar de eigen pagina's. Lees dat voordat je een grote bestelling plaatst, want bij verbruiksgoederen is retourneren vaak duurder dan het product. Voor bedrijven is er daarnaast een wholesale-partnership, wat betekent dat grotere afnames via een aparte route lopen. Bestel je voor een zaak, vraag dan eerst de voorwaarden op in plaats van hetzelfde mandje te gebruiken als voor thuis.</p>
+        <blockquote><p>Een volle winkelwagen is geen goede bestelling; een kast die klopt is dat wel.</p></blockquote>
+        <h2>Wat je overslaat</h2>
+        <p>Sla een tweede verpakking wasmiddel over als de eerste nog halfvol is. Sla seizoensdecoratie over die je volgend jaar niet terugvindt. Sla beautybundels over bij merken die je niet kent. En sla de gewoonte over om de actiepagina als startpunt te nemen: begin bij de kast en eindig bij de actie, nooit andersom.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/3397dNZS3LQ9gRccN54ORGPR1MsTPvR8EkMnREERe6ujTbM7AGj1sTgSIlnrfqYfmTz0VuP_a8FaUntVAE38ZzAZVePFRQYe4tu50aXq0UQ_c_c?url=https%3A%2F%2Fwww.lavonio.be%2F" target="_blank" rel="sponsored nofollow noopener">Bekijk het assortiment bij Lavonio</a></p>
+        </div>
+        <p>Prijzen, acties en leveringsvoorwaarden verschillen per moment, dus controleer de productpagina voordat je afrekent. De indeling in drie soorten aankopen blijft hetzelfde, ook als de acties wisselen.</p>
+        <p style="font-size:13px;color:#888;">Lavonio 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/3397dNZS3LQ9gRccN54ORGPR1MsTPvR8EkMnREERe6ujTbM7AGj1sTgSIlnrfqYfmTz0VuP_a8FaUntVAE38ZzAZVePFRQYe4tu50aXq0UQ_c_c?url=https%3A%2F%2Fwww.lavonio.be%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

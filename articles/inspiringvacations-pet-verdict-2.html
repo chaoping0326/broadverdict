@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspiring Vacations: using price to cut the tour grid down | The Daily Verdict</title>
+    <meta name="description" content="Inspiring Vacations prices run from about 1,300 to over 20,000 dollars. How to use that spread as a filter rather than a ranking, and shortlist in one sitting.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Pet Supplies &middot; Guide</span>
+    <h1>Inspiring Vacations: using price to cut the tour grid down</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Jun 8, 2026 &middot; 8 min read</div>
+        <p>Open the deals page and the first thing you notice is not a destination. It is a column of numbers, and the numbers run from roughly 1,300 dollars to more than 20,000. That spread is the most useful thing on the page, because it is the only information on the grid that is both consistent across every tour and honest about scale. Everything else — the photo, the headline, the little badge — is there to make one row feel different from the next. The price is there to help you decide which rows you are even allowed to consider.</p>
+        <h2>Price is the only scale you can see</h2>
+        <p>A tour listing tells you three things before you click: where, when, and how much. Of those three, the price is the one that quietly encodes the size of the whole thing. Two weeks and several internal flights do not cost the same as a long weekend in one city, and the number is the only visible clue to which one you are looking at. Treat the price as a scale rather than a ranking, and the grid becomes sortable. Treat it as a ranking, and you will spend an hour reading tours you were never going to book.</p>
+        <table>
+            <thead><tr><th>Band on the page</th><th>The question it should trigger</th><th>The trap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>The lowest rows</td><td>How many days is this, and what is not included?</td><td>Assuming cheap means short when it often means basic</td></tr>
+            <tr>
+            <td>The middle rows</td><td>What does the extra money buy — days, hotels, or included meals?</td><td>Paying for inclusions you would not use</td></tr>
+            <tr>
+            <td>The highest rows</td><td>Is this a longer trip or a more comfortable one?</td><td>Assuming the top price is the better trip</td></tr>
+            <tr>
+            <td>Two similar prices, different tours</td><td>Which itinerary has empty days?</td><td>Choosing on photos instead of pace</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/0b0di6TKlpFymlKjX6AQjLmtD4I_bnr2zY32Xf58dD1NZLeNqrBlr_bKtV_a1mIay73ufOIoT21iFqzgXeQb_atKlzUKjm3anSmJzRqeCrosEA_c_c?url=https%3A%2F%2Fwww.inspiringvacations.com%2Fnz" target="_blank" rel="sponsored nofollow noopener">Shop Inspiringvacations</a>.</p>
+        <p>That last row does the most work. Once two tours sit within a few hundred dollars of each other, the price stops discriminating and the itinerary starts. Two trips at the same price can differ by three travel days, one included meal a day, or a hotel that is central rather than on a ring road. None of that shows in a grid, which is why the click matters more than the scan.</p>
+        <h2>Same budget, two different trips</h2>
+        <p>A fixed budget can buy one long, simple trip or one shorter, more comfortable one, and most people never consciously choose between them. It is worth choosing on purpose, because the two purchases feel completely different afterwards. A long trip with basic hotels gives you more days and more transfers; a short trip with better hotels gives you fewer days and less friction. Neither is better, but mixing the two halves — long and expensive — is how a budget quietly doubles.</p>
+        <p>The practical version: decide your number first, then decide whether the number should buy days or comfort. If you pick days, expect to spend more of the trip in transit and to read the hotel line carefully. If you pick comfort, expect to come home with fewer photographs and less exhaustion. Then look for tours in that band and stop scrolling outside it.</p>
+        <h2>The edit and the deals are different lists</h2>
+        <p>The page carries an editorial section, The Inspiring Edit, next to the deal carousel and the weekly offers. They are not the same list and they do not do the same job. The edit exists to show you what the operator thinks is interesting — a destination, a season, a style of travel. The deals exist to move specific departures. Read the edit when you do not yet know where you want to go, and read the deals when you already know. Reading them in the wrong order is how people end up booking a trip they can explain in one word.</p>
+        <h2>One question for the experts</h2>
+        <p>The site offers a conversation with a travel expert, and the temptation is to arrive with a list of five questions. Bring one instead: which of these two tours has more empty time, and what does the extra money buy? That single question separates two itineraries faster than any brochure, because it forces the answer into days and dollars. If the reply is a description of hotels, you have learned something about the tour as well.</p>
+        <h2>Four ways to cut the grid down</h2>
+        <ul>
+            <li>Set a ceiling and hide everything above it: a tour you cannot comfortably afford is not a shortlist item, it is a fantasy with a booking button.</li>
+            <li>Filter by month before you filter by destination, because dates rule out more tours than places do.</li>
+            <li>Keep only tours with at least one day that has nothing scheduled — that is where a trip stops being a schedule.</li>
+            <li>Write down the total including the extras you always buy, and compare that number rather than the headline.</li>
+        </ul>
+        <h2>What I would not do near the top of the range</h2>
+        <p>I would not spend the top of the range on a trip whose itinerary I have not read line by line. At that price the details are the product: which hotels, which internal flights, how many nights in each place, what happens if a connection moves. I would not assume the most expensive tour is the best guided one either — price tracks length and inclusions more reliably than it tracks quality. And I would not treat a percentage off as a reason to move up a band: the same twenty per cent that saves a few hundred at the bottom of the range adds a thousand at the top.</p>
+        <blockquote><p>The number on a tour card does not tell you which trip is better. It tells you which trips are in the same conversation, and most of the work is refusing to hold three conversations at once.</p></blockquote>
+        <h2>The order to narrow in</h2>
+        <p>Budget first, then month, then pace, then destination. That order feels backwards, because most people start with a place they saw in a photo — but it is the order that gets you from a grid of forty tours to a shortlist of two, and it is the order in which the information is actually reliable. Destination is the variable you can change last, because almost every destination has a tour in more than one band.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/0b0di6TKlpFymlKjX6AQjLmtD4I_bnr2zY32Xf58dD1NZLeNqrBlr_bKtV_a1mIay73ufOIoT21iFqzgXeQb_atKlzUKjm3anSmJzRqeCrosEA_c_c?url=https%3A%2F%2Fwww.inspiringvacations.com%2Fnz" target="_blank" rel="sponsored nofollow noopener">Browse Inspiring Vacations tours</a></p>
+        </div>
+        <p>Then check the date the offer ends and treat it as a deadline for the shortlist rather than for the payment. A price that expires is only a problem if you have not decided; once you have two tours in front of you and a budget written down, an expiring discount is simply information.</p>
+        <p style="font-size:13px;color:#888;">Inspiringvacations 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/0b0di6TKlpFymlKjX6AQjLmtD4I_bnr2zY32Xf58dD1NZLeNqrBlr_bKtV_a1mIay73ufOIoT21iFqzgXeQb_atKlzUKjm3anSmJzRqeCrosEA_c_c?url=https%3A%2F%2Fwww.inspiringvacations.com%2Fnz" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

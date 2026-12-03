@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping a Cold-Weather Sale: What 30% Off Should and Should Not Buy | The Daily Verdict</title>
+    <meta name="description" content="A seasonal markdown rewards the wrong shopper by default. How to read a winter sale, judge composition, and pick the pieces that survive past February.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>Shopping a Cold-Weather Sale: What 30% Off Should and Should Not Buy</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Jan 21, 2026 &middot; 8 min read</div>
+        <p>Winter sales are the only markdowns where the discount and the weather pull in opposite directions. The reduction arrives when you finally need the coat, and it stays available long after the season that justified it has gone. Senser is currently framing its sale around cold-weather wardrobe pieces with up to 30% off, which is enough to change a decision but not enough to excuse a bad one. The useful questions are therefore not about the percentage but about the garment.</p>
+        <h2>A markdown is a statement about timing, not about quality</h2>
+        <p>Up to 30% off is a ceiling, never an average: one piece in the collection carries that number and the rest sit below it. Before you build a basket around the headline, sort the sale by the actual reduction and look at how many items sit near the top. A deep discount on an unusual colour or an extreme cut is usually the shop telling you something about demand, not generosity. The same reduction on a plain black knit means the season simply moved on, which is the kind of discount worth taking.</p>
+        <p>A seasonal markdown also tells you which sizes are left. A piece offered in a full run at 30% did not sell as expected; one offered in two sizes sold out and the leftovers are the tail of the curve. Neither is a reason to buy, but the first explains a fit that photographs differently from how it behaves, so read the size notes twice.</p>
+        <h2>Which cold-weather pieces actually earn their place</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>How often it gets worn</th><th>What to check before buying</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Wool or wool-blend coat</td><td>Daily for four months</td><td>Fibre percentage, sewn-in lining</td></tr>
+            <tr>
+            <td>Mid-layer knit</td><td>Three seasons, indoors too</td><td>Pilling, shape after a wash</td></tr>
+            <tr>
+            <td>Outer shell or parka</td><td>Only in real cold or rain</td><td>Sealed seams, hood structure, cuff closure</td></tr>
+            <tr>
+            <td>Boots with a real sole</td><td>Daily on wet ground</td><td>Tread depth, re-proofable upper</td></tr>
+            <tr>
+            <td>Scarf, hat, gloves</td><td>Every single day</td><td>Not an afterthought in cheap fibre</td></tr>
+            <tr>
+            <td>Occasion coat</td><td>Twice a winter</td><td>Layers over what you wear</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/5fd9RIcb6XySjDDW3gVk5H4LK5dYBzFGp92Xy9pYbUH_aLDMUZ_aEuXcJwtIIOb6i0fpvx_bandaXY85yWmTYaT24SulyR_bOgLNSTzoFV3_bGA_c_c?url=https%3A%2F%2Fwww.senser.net%2F" target="_blank" rel="sponsored nofollow noopener">Shop Senser</a>.</p>
+        <p>The middle rows are where a sale earns its keep. A coat and a pair of boots get worn more times before New Year than an occasion piece will in five, so a modest reduction on either is worth more than a dramatic one on something that hangs. If you only take one thing from this table, take the second column: <strong>cost per wear is a division you can do in your head</strong>, and it decides the purchase far more reliably than the tag does.</p>
+        <h2>Read the composition label before the styling</h2>
+        <p>In winter clothing the fibre list is the specification. Wool content below about half does not behave like wool — it will not hold warmth when damp and it will pill at the cuffs within a season. A coat whose shell is a synthetic blend can still be excellent if it is built for wind and rain, but it should be described that way and priced accordingly. Down needs a fill figure and a construction that keeps it from migrating into corners; without both, a puffer is a fashion item rather than a warm one. None of this is hidden: it is on the label, in the product copy, and usually in the care line at the bottom of the page.</p>
+        <p>Then look at the parts that are expensive to fix and cheap to specify. A sewn-in lining outlasts a tacked one, a two-way zip on a long coat is not a luxury, and lined pockets tell you how the interior was finished. Shoulder and armhole seams should lie flat; if they ripple on the hanger they will ripple on you.</p>
+        <h2>Five checks that replace a fitting room</h2>
+        <ul>
+            <li>Compare the measurements on the size chart with a coat you already own rather than with your body.</li>
+            <li>Check whether the sale price applies to the colour you want or only to the ones left in stock.</li>
+            <li>Confirm the return window and who pays for the return before you order two sizes.</li>
+            <li>Look at whether the piece is described as final sale, because that removes your only test.</li>
+            <li>Read the care instructions: anything that needs dry cleaning after every wear is a subscription, not a purchase.</li>
+            <li>Photograph the label when it arrives, so you can judge next season's equivalent against a real number.</li>
+        </ul>
+        <h2>The colour decision that outlives the discount</h2>
+        <p>Winter wardrobes are built from fewer pieces than summer ones, which makes colour a structural decision rather than a taste one. A camel, charcoal, navy or black coat works with everything you already own; a strong seasonal colour works with one outfit and needs a second coat to cover the rest. Deep discounts cluster on the second category, and that is not a coincidence. If you are buying your only winter coat this year, buy the boring colour at 15% rather than the interesting one at 30%, because the boring one will be worn four times as often.</p>
+        <h2>What to leave in the sale</h2>
+        <p>Leave anything you would not wear at full price in a different colour. Leave pieces that need an alteration you have not costed, because a discounted coat plus a sleeve shortening is often a full-price coat. Leave the third knit in the same weight, the boots you would not walk a kilometre in, and anything described as a trend piece — the phrase is a warning about lifespan, not a compliment.</p>
+        <blockquote><p>A winter sale is a test of whether you already knew what you needed. The discount only changes the price of a decision you should have made in October.</p></blockquote>
+        <h2>How to time the purchase</h2>
+        <p>Sale depth and size availability move in opposite directions, and the piece you want is usually the one that disappears first. If the item is a basic you will wear daily, buy when the reduction appears and stop watching; the extra ten per cent is not worth losing the size. If the item is optional, wait — seasonal sales deepen as the season ends, and the risk you carry is only that the decision is taken away from you, which for an optional purchase is no loss at all.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/5fd9RIcb6XySjDDW3gVk5H4LK5dYBzFGp92Xy9pYbUH_aLDMUZ_aEuXcJwtIIOb6i0fpvx_bandaXY85yWmTYaT24SulyR_bOgLNSTzoFV3_bGA_c_c?url=https%3A%2F%2Fwww.senser.net%2F" target="_blank" rel="sponsored nofollow noopener">Shop the Senser sale</a></p>
+        </div>
+        <p>Senser presents the current promotion as up to 30% off across seasonal cold-weather favourites, and reductions, sizes and stock change as the collection sells through. Treat the percentage as a filter and the label as the specification; the price you see at checkout is the one that counts.</p>
+        <p style="font-size:13px;color:#888;">Senser 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/5fd9RIcb6XySjDDW3gVk5H4LK5dYBzFGp92Xy9pYbUH_aLDMUZ_aEuXcJwtIIOb6i0fpvx_bandaXY85yWmTYaT24SulyR_bOgLNSTzoFV3_bGA_c_c?url=https%3A%2F%2Fwww.senser.net%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

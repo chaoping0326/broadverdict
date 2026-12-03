@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogan: using the price bands to choose what to buy first | The Daily Verdict</title>
+    <meta name="description" content="From $325 to $2,925, Hogan's page is easier to read by band than by photo: the $625 Never Off, the shearling edit, bags and the Final Sale label.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Footwear &middot; Guide</span>
+    <h1>Hogan: using the price bands to choose what to buy first</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Nov 1, 2026 &middot; 8 min read</div>
+        <p>Hogan's homepage is short, and three numbers do most of the work of sorting it. The lowest price on the page sits at $325, the Never Off sneaker is $625 in each of its colourways, and the top of the range reaches $2,925. Between those figures sit the bags, the shearling edit and the rest of the women's selection. Read the numbers first and the page becomes a map of what you are actually choosing between, rather than a row of photographs taken in the same light.</p>
+        <h2>Two numbers do most of the sorting</h2>
+        <p>The entry price is the useful one, because it tells you what the cheapest honest piece in the house costs: $325 buys an accessory or an entry-level shoe, not a jacket. The ceiling, $2,925, is where the outerwear and the largest leather goods sit. Everything between is a category decision rather than a quality ladder — a bag at one price and a shoe at the same price are not comparable purchases, and the site deliberately presents them side by side. Compare only within a category and the number stops being a ranking.</p>
+        <p>The page also mixes two kinds of block, and knowing which is which saves a pass. Categories — women, bags — are where you end up, and they are organised for browsing. Edits — the shearling selection, the new arrivals — are where you start, because someone has already made a choice for you and a short list is easier to argue with than a long one.</p>
+        <table>
+            <thead><tr><th>Block on the page</th><th>What is in it</th><th>Price anchor</th><th>Decision it forces</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Never Off</td><td>One sneaker model, several colourways</td><td>$625</td><td>Which colour you will actually look after</td></tr>
+            <tr>
+            <td>The shearling edit</td><td>Shearling-lined pieces</td><td>Above the entry band</td><td>Eight weeks of cold, or six months of wear</td></tr>
+            <tr>
+            <td>Bags</td><td>Leather goods and totes</td><td>Middle band and up</td><td>What you carry, not what the outfit wants</td></tr>
+            <tr>
+            <td>Women</td><td>The full clothing and shoe selection</td><td>$325 to $2,925</td><td>Category first, then size</td></tr>
+            <tr>
+            <td>New arrivals (23)</td><td>Twenty-three new pieces</td><td>Across the range</td><td>Whether new is a reason, or just timing</td></tr>
+            </tbody>
+        </table>
+        <p>Toute la collection et les prix actuels : <a href="https://app.partnermatic.com/track/c643LQ3IUa3mdE3d1qvpEs4_bNbGEZSiYTp_bQHywxGUQmumFLZabd8LeEyEiYtLOWqVuAbz_bNdVJLrpEDVP0WR2NYnCdM_bP7lHvIhDAEeAg_c_c?url=https%3A%2F%2Fwww.hogan.com%2F" target="_blank" rel="sponsored nofollow noopener">Découvrir Hogan</a>.</p>
+        <h2>The Never Off sneaker: one model, several colourways</h2>
+        <p>The Never Off appears repeatedly at $625, and the repetition is not a pricing accident: it is one model offered in several colourways, including off white and gold, with the variant count printed on each card. That changes the question from which shoe to which finish. An off-white sneaker and a gold one are the same purchase at the same price and a completely different maintenance contract; the gold survives a winter of pavements, the off white needs a cloth and a decision every week. Choose the colour by the life you have, not by the one in the photograph.</p>
+        <h2>The shearling edit is a season, not a wardrobe</h2>
+        <p>The page gives the shearling selection its own block, which is a hint about how to read it: as a short season rather than a long-term purchase. Lined shoes are wonderful for eight to ten weeks of real cold and unpleasant in March, when the lining holds warmth you no longer want. The question is not whether it is beautiful but how many weeks a year you will wear it. Under six, buy the unlined version and a warm sock; over ten, the lining earns its place.</p>
+        <h2>Bags: measure the contents</h2>
+        <p>The bags deserve their own pass because they fail for a reason that has nothing to do with taste. A tote that holds a laptop, an umbrella and a bottle is a different object from one that holds a phone and a cardholder, and the site shows both in the same tidy light. Decide the contents first — the largest thing you carry daily and the smallest thing you refuse to leave behind — then look at the bag that takes both. Check the strap as well: if it will not pass over a winter coat, the bag lives indoors until April.</p>
+        <h2>New arrivals (23)</h2>
+        <p>The new arrivals block is numbered, which is more useful than it looks: twenty-three pieces is small enough to read in one sitting and to compare properly. A numbered drop rewards a single slow pass, while a wall of two hundred rewards scrolling. It is also a list you can finish, and finishing is the only honest way to know whether a drop contains anything for you. If you are going to look at anything in order, look at this first, then at the category you actually came for.</p>
+        <h2>Final Sale is a label, not a discount</h2>
+        <p>Some cards carry a Final Sale note. Read it before the size, because it usually marks a piece that will not be restocked and will not return in another size. That makes it a good buy if you already know the model and the fit, and a poor one if this is your first pair from the brand. A discount cannot fix a shoe that is half a size wrong, and this is the one block on the page where a mistake is permanent.</p>
+        <ul>
+            <li>Category first: shoe, bag or outerwear, never mixed in one comparison.</li>
+            <li>The colour, priced against the maintenance it will ask for.</li>
+            <li>Weeks of wear, for anything shearling-lined.</li>
+            <li>The strap over a winter coat, for every bag.</li>
+            <li>The Final Sale note, before checking whether your size exists.</li>
+        </ul>
+        <blockquote><p>The pair you keep is not the one that looked best on the page. It is the one that still fits at six in the evening.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with the piece you will wear five days a week, in the colour you are willing to look after. Then the piece the weather asks for, if the season is right. Then the bag, whose size follows from what you carry rather than from the outfit. Leave the top of the range until last, not because it is the best, but because it is the piece worth buying only once the three below it are already in use.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/c643LQ3IUa3mdE3d1qvpEs4_bNbGEZSiYTp_bQHywxGUQmumFLZabd8LeEyEiYtLOWqVuAbz_bNdVJLrpEDVP0WR2NYnCdM_bP7lHvIhDAEeAg_c_c?url=https%3A%2F%2Fwww.hogan.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hogan</a></p>
+        </div>
+        <p>Prices move between seasons and the sale labels change with the stock, so the figure that applies is the one on the product page when you order. The structure does not: category, colour, lining, size. <strong>Buy the pair you will still be wearing in November, not the one that photographs best today.</strong></p>
+        <p style="font-size:13px;color:#888;">Hogan 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/c643LQ3IUa3mdE3d1qvpEs4_bNbGEZSiYTp_bQHywxGUQmumFLZabd8LeEyEiYtLOWqVuAbz_bNdVJLrpEDVP0WR2NYnCdM_bP7lHvIhDAEeAg_c_c?url=https%3A%2F%2Fwww.hogan.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

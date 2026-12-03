@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F-Secure: match the plan to the incident, not the list | The Daily Verdict</title>
+    <meta name="description" content="Three products, one free tool: choosing between F-Secure Total, Internet Security and Scam Protection by naming the problem and counting devices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Software &middot; Guide</span>
+    <h1>F-Secure: match the plan to the incident, not the list</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Nov 1, 2026 &middot; 8 min read</div>
+        <p>Security software is sold like insurance and bought like a panic. The F-Secure front page is built to interrupt that: before any plan appears it names what it defends against — malware, scams, cyber threats, tracking and surveillance — and only then offers three products. Reading it in that order turns a vague worry into a shortlist, because each product answers one of those sentences rather than all of them at once.</p>
+        <h2>Name the incident, not the product</h2>
+        <p>Before opening a pricing page, write down the last thing that actually worried you. Was it a text message asking you to confirm a delivery, a link that looked like your bank, a warning that your device was infected, or the feeling that everything you search for follows you into an advert? Those are four different problems and they do not live in the same product. The site's own headings are the map: <em>Defend against malware, scams, and cyber threats</em> covers the first three, <em>Protect your online activities from tracking and surveillance</em> covers the fourth.</p>
+        <h2>Three products, three jobs</h2>
+        <p>The range is short enough to read in full, which is unusual in this category. The shortlist looks like this.</p>
+        <table>
+            <thead><tr><th>Product</th><th>What the page positions it for</th><th>Buy it if</th><th>Skip it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>F-Secure Total</td><td>All of the above, across several devices</td><td>A laptop, a phone and at least one more device in the household</td><td>You will only install it on the machine you are typing on</td></tr>
+            <tr>
+            <td>F-Secure Internet Security</td><td>Malware, scams and threats on the device you use</td><td>One computer carries the risk and the rest is already covered</td><td>You also want the tracking and surveillance side</td></tr>
+            <tr>
+            <td>F-Secure Scam Protection</td><td>Scam messages and fraudulent contact specifically</td><td>The worry is a message, not a virus</td><td>You have no plan for the device itself</td></tr>
+            <tr>
+            <td>F-Secure Deepfake Detector</td><td>A free tool for checking whether an image or video is AI-made</td><td>You were sent something and you are not sure</td><td>You want ongoing cover rather than a single check</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d4e255Y5QXUcADUrDMoGYh2dnMdKjDMFYn_alBPXo9dJayrMMT40hemvD6QEsbXimT8rMuH5X7PTGs0Uqu1_aVZIOJdmzM2l8s2Bg6LXeRmg_c_c?url=https%3A%2F%2Fwww.f-secure.com%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop F Secure</a>.</p>
+        <h2>Count the devices before you choose a tier</h2>
+        <p>The most expensive mistake in this category is buying a multi-device product for one device, or a single-device product for a household. Total is described as protection across multiple devices, and it only makes sense if you install it on all of them; an unprotected laptop on the same home network undoes the point of the phone being covered. Count first: the phone, the tablet, the computer you work on, the one in a drawer, and anyone else's device you are paying for. That number, not the feature list, decides the tier.</p>
+        <p>The page promises that online security is made easy, and for the purchase that is true. The part that is not easy is the second evening: installing it everywhere, signing the household in, and remembering which device was left out. A plan is only as strong as the device you forgot, which is why the count is worth doing on paper before the comparison begins.</p>
+        <h2>Use the free tool before you pay for anything</h2>
+        <p>The most useful entry point on the site costs nothing: a Deepfake Detector, presented at the top of the page as a new free tool. If what sent you looking was a video or a photograph someone sent you, put it through the tool first. It will not tell you whether your laptop is infected and it is not a substitute for a plan, but it answers the question that started the search — which is worth doing before a checkout page answers a different one.</p>
+        <h2>Choose the country before you read a price</h2>
+        <p>The first thing the site asks is which country you are in. That is not a cookie banner: the choice sets currency, price, billing and the support channel, and the figures visible before choosing may not be the ones you end up paying. Pick the country first, then read the number. If you move between two countries, decide which one will be billing you for the next twelve months, because switching later is a cancellation and a new purchase rather than a preference.</p>
+        <h2>The partner report is aimed at you too</h2>
+        <p>F-Secure publishes a Scam Intelligence and Impacts Report 2026 for partners, and the consumer version of its finding is worth keeping: a modern scam does not look criminal, it looks like marketing. That is why scam protection is the feature to prioritise when you are buying only one thing, and why malware cover alone is a half-answer to a problem that now arrives as a message rather than as a file. It is also the reason to check the free tool before choosing a tier: the message is the attack, and the file is only what comes next.</p>
+        <ul>
+            <li>The last incident, written down, before any product name.</li>
+            <li>The number of devices, before the tier.</li>
+            <li>Whether the country version matches the country you will be billed in.</li>
+            <li>Whether a free check already answers your question, so you do not buy for the wrong reason.</li>
+            <li>The renewal terms as printed on the page, before the first payment.</li>
+        </ul>
+        <blockquote><p>A plan installed on one device is not protection. It is one protected device standing next to an unprotected one.</p></blockquote>
+        <h2>What I would not pay for</h2>
+        <p>A second product that overlaps with the first. A subscription for a device you do not use daily. A tier chosen because its feature list was longest, before you knew which of the four sentences was your problem. And a purchase made in the hour after a suspicious message: that hour is the worst moment to compare plans, and a plan chosen in it tends to be the most expensive one, because fear compares nothing. That is exactly why the free tool sits at the top of the page and the country selector comes before the prices.</p>
+        <h2>An order that holds for a year</h2>
+        <p>Write the incident, count the devices, open the country version, choose the product that covers the incident, and install it on every device you counted, on the same evening. Then put the renewal date in the calendar with a reminder a month early, because the only thing worse than choosing the wrong tier is paying for the right one twice.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/d4e255Y5QXUcADUrDMoGYh2dnMdKjDMFYn_alBPXo9dJayrMMT40hemvD6QEsbXimT8rMuH5X7PTGs0Uqu1_aVZIOJdmzM2l8s2Bg6LXeRmg_c_c?url=https%3A%2F%2Fwww.f-secure.com%2Fhome" target="_blank" rel="sponsored nofollow noopener">Explore F-Secure</a></p>
+        </div>
+        <p>Prices and plan names change, so the figure that applies is the one on your country's page at checkout. The order does not change: incident, devices, country, product. <strong>Choose the sentence you need answered and the plan chooses itself.</strong></p>
+        <p style="font-size:13px;color:#888;">F Secure 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d4e255Y5QXUcADUrDMoGYh2dnMdKjDMFYn_alBPXo9dJayrMMT40hemvD6QEsbXimT8rMuH5X7PTGs0Uqu1_aVZIOJdmzM2l8s2Bg6LXeRmg_c_c?url=https%3A%2F%2Fwww.f-secure.com%2Fhome" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

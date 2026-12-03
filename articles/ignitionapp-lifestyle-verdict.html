@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ignition for bookkeepers: price first, proposal second | The Daily Verdict</title>
+    <meta name="description" content="Most proposal problems are pricing problems in disguise. How to set up pricing, proposals and payments in Ignition, in the order that gets invoices paid.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>Ignition for bookkeepers: price first, proposal second</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Jun 14, 2026 &middot; 8 min read</div>
+        <p>Most bookkeeping and advisory firms do not have a proposal problem. They have a pricing problem that arrives disguised as a proposal problem. The symptom is familiar: a client says yes and you feel relief rather than satisfaction, or a proposal sits unanswered for three weeks while you quietly hope it dies. Both are signals that the price was set by feel, and that the document meant to explain it had nothing to explain. Fix the order of the work — price, then proposal, then collection — and the rest of the workflow gets simpler.</p>
+        <h2>The order that works</h2>
+        <p>Ignition is built around the sequence from prospect to paid, with pricing, proposals, e-signature and payments in one line. That matters less as a feature list than as a constraint on how you work: you cannot skip the pricing step and hope the proposal carries it. Decide the number before you open the proposal, and the document becomes a short explanation instead of a negotiation.</p>
+        <table>
+            <thead><tr><th>Step</th><th>What it locks in</th><th>What breaks without it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Price the service</td><td>A number you can defend in one sentence</td><td>Every proposal turns into a bespoke quote</td></tr>
+            <tr>
+            <td>Build the proposal</td><td>Scope, inclusions and the fee in one place</td><td>Clients compare on price alone, because scope is missing</td></tr>
+            <tr>
+            <td>Send for signature</td><td>A dated record of what was agreed</td><td>Work starts before anything is signed</td></tr>
+            <tr>
+            <td>Collect payment</td><td>A payment schedule attached to the engagement</td><td>Chasing becomes a monthly manual task</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/102dbK0e18jZSP9p_ag7Y0CZ_aJfiBAalWE6usTG9c80jdEvLiutYAsZZji_b9mq1rChAXLYade9tVMJh4S1_akhLXVYvzl2j_bADYHAbhsIFaA_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ignitionapp</a>.</p>
+        <p>Read the middle column as a chain. If the price is vague, the proposal has to hedge; if the proposal hedges, the signature is delayed; if the signature is delayed, the payment schedule starts late. Almost every slow month in a service firm traces back to the first row of that table.</p>
+        <h2>A proposal is a pricing document</h2>
+        <p>The reason proposals get rewritten endlessly is that they carry two jobs at once: they describe what the client gets, and they justify what it costs. Those two jobs belong together, but only if the scope is written in the client's language rather than the firm's. "Monthly bookkeeping" describes an activity. "Books closed by the tenth, reconciled, with a monthly summary call" describes an outcome, and an outcome can be priced without argument. When the scope is written as outcomes, the fee stops looking arbitrary, and the option to raise it later stops feeling like a confrontation.</p>
+        <p>The same logic applies to tiers. If you offer three levels, make the middle one the one you want most clients to choose, and make the difference between levels something the client can feel — response time, reporting depth, the number of calls. A tier that differs only in price is not a tier, it is a test of how much the client likes you.</p>
+        <h2>Getting paid is a workflow</h2>
+        <p>Payment is where most firms still work manually, and where the software earns its place. A payment schedule attached to the engagement at signature turns collection from a monthly memory exercise into a default. The practical rule: never sign an engagement without a collection date attached to it. A proposal signed in March with no schedule attached will be invoiced in April, chased in May, and discounted in June.</p>
+        <h2>What 8,500 businesses actually tells you</h2>
+        <p>The site notes that more than 8,500 service-based businesses use the product, and it names a feature called Price Insights. Neither the number nor the feature makes your pricing correct. What they do tell you is that the workflow is not exotic: your peers are running proposals and payment schedules in the same shape, which makes peer pricing comparable and your own hesitation less special. Use it as a reference point, not as an answer.</p>
+        <h2>Set this up in week one</h2>
+        <ul>
+            <li>One service catalogue with your three most common engagements, each with a fixed fee and a written scope — no hourly fallback hidden in the notes.</li>
+            <li>A proposal template whose first page states the outcome and the fee, and whose second page lists what is not included.</li>
+            <li>A payment schedule attached to every engagement, with the first instalment due at signature rather than after the first month.</li>
+            <li>One pipeline board that shows proposal status honestly, including the ones you are waiting on rather than the ones you have won.</li>
+            <li>A single place where the signed proposal and the payment record live together, so the March conversation can be answered in April.</li>
+        </ul>
+        <h2>Automate follow-up, not judgement</h2>
+        <p>The two things genuinely worth automating are the boring ones: reminders on unsigned proposals, and reminders on unpaid instalments. Both are predictable, both are easy to forget, and neither requires taste. What is not worth automating is the conversation about scope. An automatic nudge after four days is helpful; an automatic proposal generated from a price list without looking at the client's books is how firms end up delivering work they never priced.</p>
+        <blockquote><p>"Ignition allowed us to more than double our revenue. It's replaced and sped up the proposal and sales process and we can scale the number of proposals we send out."</p></blockquote>
+        <p>That quote is instructive for what it does not say. It does not claim the software found the clients or set the prices. It says the process got faster and the volume became manageable — which is what a workflow tool can honestly promise, and what a firm should expect from it.</p>
+        <h2>What it costs to start</h2>
+        <p>The page advertises getting started as simple and free, and the price shown is 0 dollars, so the honest way to evaluate it is to build one real proposal rather than a demo. Take a client you already know, price the work in the tool, send it, and see whether the document reads the way you would explain it on a call. If it does, the rest of the setup is copying the pattern; if it does not, the problem is the scope wording, and no tool will fix that.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/102dbK0e18jZSP9p_ag7Y0CZ_aJfiBAalWE6usTG9c80jdEvLiutYAsZZji_b9mq1rChAXLYade9tVMJh4S1_akhLXVYvzl2j_bADYHAbhsIFaA_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">Start free with Ignition</a></p>
+        </div>
+        <p>Then set a review date, eight weeks out, and look at three numbers: how many proposals went out, how many were signed, and how many instalments arrived without a manual chase. Those three numbers describe the health of the practice better than any dashboard built to impress you.</p>
+        <p style="font-size:13px;color:#888;">Ignitionapp 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/102dbK0e18jZSP9p_ag7Y0CZ_aJfiBAalWE6usTG9c80jdEvLiutYAsZZji_b9mq1rChAXLYade9tVMJh4S1_akhLXVYvzl2j_bADYHAbhsIFaA_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>

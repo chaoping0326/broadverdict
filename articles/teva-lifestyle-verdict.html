@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teva Sandals: Pick by the Label, Not the Look | The Daily Verdict</title>
+    <meta name="description" content="The site tags each pair with a best use — everyday, travel, day hikes, festival. How to read those tags, what the listed prices are, and where to save.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,400&family=Libre+Franklin:wght@400;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --paper:#F3EFE6; --ink:#14110D; --ink-soft:#322D24; --muted:#6B6355; --rule:#C7BDA9; --red:#A8322A; --t:all .25s ease; }
+        body { font-family:'Spectral',Georgia,serif; background:var(--paper); color:var(--ink-soft); line-height:1.7; }
+        .container { max-width:1120px; margin:0 auto; padding:0 22px; }
+        .dateline { background:var(--ink); color:var(--paper); font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+        .dateline .container { display:flex; justify-content:space-between; align-items:center; height:34px; }
+        header { border-bottom:1px solid var(--ink); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+        .logo { font-family:'Fraunces',serif; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+        .logo span { color:var(--red); }
+        .nav-links a { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink); text-decoration:none; margin-left:26px; }
+        .nav-links a:hover { color:var(--red); }
+        .article { max-width:760px; margin:46px auto 0; }
+        .tag { font-family:'Libre Franklin',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+        .article h1 { font-family:'Fraunces',serif; font-weight:900; font-size:44px; line-height:1.06; margin:12px 0 16px; color:var(--ink); }
+        .byline { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:9px 0; margin-bottom:26px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-family:'Fraunces',serif; font-weight:600; font-size:26px; margin:38px 0 14px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 20px; } .article li { margin-bottom:8px; font-size:16px; }
+        .note { border:1px solid var(--rule); border-left:4px solid var(--red); background:#EFE9DC; padding:18px 22px; margin:26px 0; }
+        .note h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:8px; }
+        .note p { font-size:15px; margin:0; }
+        .pull { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); font-family:'Fraunces',serif; font-size:22px; font-style:italic; line-height:1.4; padding:20px 0; margin:30px 0; color:var(--ink); }
+        .verdict { background:var(--ink); color:var(--paper); padding:28px 30px; margin:32px 0; }
+        .verdict h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#C9BFA9; margin-bottom:8px; }
+        .verdict .score { font-family:'Fraunces',serif; font-size:44px; font-weight:900; color:#fff; line-height:1; }
+        .verdict p { color:#D8CFBB; font-size:15px; margin:10px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:34px 0; }
+        .pros, .cons { border:1px solid var(--rule); padding:22px 24px; background:#EFE9DC; }
+        .pros h3, .cons h3 { font-family:'Libre Franklin',sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:12px; }
+        .pros h3 { color:#1F6B3A; } .cons h3 { color:var(--red); }
+        .pros li, .cons li { margin-left:18px; font-size:15px; margin-bottom:6px; }
+        .cta { text-align:center; border:2px solid var(--ink); padding:36px 30px; margin:40px 0; }
+        .cta h3 { font-family:'Fraunces',serif; font-size:24px; color:var(--ink); margin-bottom:10px; }
+        .cta p { font-family:'Libre Franklin',sans-serif; font-size:14px; color:var(--muted); margin-bottom:20px; }
+        .btn { display:inline-block; font-family:'Libre Franklin',sans-serif; font-weight:700; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:14px 30px; background:var(--ink); color:var(--paper); transition:var(--t); }
+        .btn:hover { background:var(--red); }
+        .related { border-top:1px solid var(--rule); margin-top:44px; padding-top:24px; }
+        .related h2 { font-family:'Libre Franklin',sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:14px; border:none; padding:0; }
+        .related a { display:block; font-family:'Fraunces',serif; font-size:19px; color:var(--ink-soft); text-decoration:none; margin-bottom:10px; }
+        .related a:hover { color:var(--red); }
+        footer { border-top:3px double var(--ink); margin-top:60px; padding:36px 0 24px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:26px; }
+        .foot-col h4 { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
+        .foot-col p { font-size:14px; color:var(--muted); }
+        .foot-col a { display:block; font-size:14px; color:var(--muted); text-decoration:none; margin-bottom:8px; }
+        .foot-col a:hover { color:var(--red); }
+        .colophon { font-family:'Libre Franklin',sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--rule); }
+        @media(max-width:768px){ .article h1{font-size:32px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} .dateline .container span:nth-child(2){display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="dateline">
+    <div class="container">
+        <span>Independent Edition</span>
+        <span>Beauty Desk</span>
+        <span>September 20, 2026</span>
+    </div>
+</div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">The Daily <span>Verdict</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Front Page</a>
+            <a href="../index.html#dispatches">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="tag">Lifestyle &middot; Guide</span>
+    <h1>Teva Sandals: Pick by the Label, Not the Look</h1>
+    <div class="byline">By the Editorial Desk &middot; Filed Apr 9, 2026 &middot; 8 min read</div>
+        <p>Teva's product cards carry a line most shops leave out: a “Best For” tag. The Hurricane XLT3 is tagged day hikes and everyday wear, the Terra Fi 5 Universal technical hikes and day hikes, the Midform Infinity everyday wear and festival. That single line is a better starting point than any photograph, because it tells you what the shoe was built to do before you start arguing with yourself about colour. Read the tags down the page and the range sorts itself into three jobs: walking around a city, walking a trail, and standing at a festival for six hours.</p>
+        <h2>Three Jobs, Eight Pairs</h2>
+        <p>The list is compact enough to hold in your head. Travel and everyday: the Original Universal Slim at $44.99, the TirraTraveler Flip-Flop at $44.99, the TirraTraveler Slingback at $62.99. Trail: the Hurricane XLT3 and the Tirra Sport, both at $69.99, and the Terra Fi 5 Universal at $83.99. Style-leaning everyday: the Midform Infinity and the Midform Kena Slim, both at $51.99. What separates them is not the price ladder but the sole and the strap count — which is exactly what the tags encode. Prices are listed as sale prices, with most pairs marked 30% to 31% off.</p>
+        <table>
+            <thead><tr><th>Pair</th><th>Price</th><th>Best for</th><th>Colours listed</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Original Universal Slim</td><td>$44.99</td><td>Everyday wear, travel</td><td>3</td></tr>
+            <tr>
+            <td>TirraTraveler Flip-Flop</td><td>$44.99</td><td>Everyday wear, travel</td><td>3</td></tr>
+            <tr>
+            <td>Midform Infinity</td><td>$51.99</td><td>Everyday wear, festival</td><td>1</td></tr>
+            <tr>
+            <td>Midform Kena Slim</td><td>$51.99</td><td>Everyday wear, festival</td><td>1</td></tr>
+            <tr>
+            <td>TirraTraveler Slingback</td><td>$62.99</td><td>Everyday wear, travel</td><td>2</td></tr>
+            <tr>
+            <td>Tirra Sport</td><td>$69.99</td><td>Everyday, casual hikes, travel</td><td>4</td></tr>
+            <tr>
+            <td>Hurricane XLT3</td><td>$69.99</td><td>Day hikes, everyday wear</td><td>5</td></tr>
+            <tr>
+            <td>Terra Fi 5 Universal</td><td>$83.99</td><td>Technical hikes, day hikes</td><td>5</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/8238njeBa6hdVKD9FvKgU3JRBT1rbFV7AW3aTa_b9ENMQpV6kJAR2NI6zdDJcz1Yj7K3RHOEZVyncN4rtUHnuyv4Gp5wwOCZI1_aB1uPrtJg_c_c?url=https%3A%2F%2Fwww.teva.com" target="_blank" rel="sponsored nofollow noopener">Shop Teva</a>.</p>
+        <p>If two pairs cost the same and one lists five colours while the other lists one, the one with five is the pair the brand expects to sell through — and the one with one colour is the pair you buy because you like it. Neither is a mistake, but only one of them will still be available in your size next month.</p>
+        <h2>What the Extra Money Buys</h2>
+        <p>Between the $44.99 Original Universal Slim and the $83.99 Terra Fi 5 Universal there is a $39 difference, and it is not styling. The trail-tagged pairs are built for uneven ground: more strap contact, a firmer platform, a sole that expects to be wet. If your walking is pavements, airport queues and a beach path, the cheaper pair is the better buy and the extra money buys nothing you will feel. If you are going to walk rocky ground for hours, the terms “technical hikes” and “day hikes” on the card are the signal to spend. Buy the job you actually have, not the job you are planning to take up in spring.</p>
+        <h2>One Pair or Two?</h2>
+        <p>Most people who end up happy with sandals own two pairs rather than one, and the split is usually travel plus trail. That is not a sales pitch, it is a consequence of the tags: no single pair is listed as best for both a festival and a technical hike. If you are only buying one, choose the pair whose tag line covers the most of your week. The Hurricane XLT3 is the widest net here — day hikes and everyday wear, five colours, $69.99 — which makes it the safest single purchase. The Tirra Sport adds travel and casual hikes to the same job description for the same price, with one fewer colour.</p>
+        <h2>Straps, Sizing and the First Week</h2>
+        <p>Sandals are sized by foot length, but they are judged by straps. A slingback and a flip-flop hold the foot in completely different ways, and the pair that feels secure in the shop can rub by the third kilometre if a strap sits slightly off. Fit them late in the day, when the foot is at its largest, and walk on a hard floor rather than carpet. Adjust every strap before you decide, then adjust them again after a week, because the webbing gives slightly once it is wet and dry a few times. A sandal that needs constant re-tightening is the wrong shape, not the wrong size.</p>
+        <ul>
+            <li>Match the tag to your week, not to your holiday plans.</li>
+            <li>Try both feet: most people are half a size apart and only notice on a slope.</li>
+            <li>Walk on tile, not carpet, before deciding a strap is comfortable.</li>
+            <li>Check how many colours the pair comes in — five means it is a core style.</li>
+            <li>Give a new pair a short first day and a long second one.</li>
+        </ul>
+        <h2>Deals, Gift Cards and the Cozy End</h2>
+        <p>The seasonal deals section is where the eight pairs above live, and the discounts are already in the listed prices, so there is no code to hunt for. Beyond sandals, the range extends in two directions. The ReEmber collection is the cold-weather answer — the site describes it as made for chilly mornings and nights under the stars — and it is the right gift for someone who already owns sandals. Gift cards cover the case where you know the person but not the size, which is the honest solution when the recipient is a teenager or a colleague. The gift guide splits into her, him, kids and under $100, and that under-$100 shelf holds most of the sandals listed here.</p>
+        <blockquote><p>The best sandal is the one whose tag describes your actual week.</p></blockquote>
+        <h2>What Not to Buy</h2>
+        <p>Do not buy a technical pair for a city holiday; the extra structure shows up as weight on a hot pavement. Do not buy a flip-flop for a hike, however short. Do not buy a single-colour style in a size you have not worn before, because there is no second colourway to exchange into. And do not buy two pairs of the same job at once — the midform and the slim midform differ in feel more than in look, and one of them will end up in the cupboard. If you are buying a gift, the card with no size is a better present than a guess.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/8238njeBa6hdVKD9FvKgU3JRBT1rbFV7AW3aTa_b9ENMQpV6kJAR2NI6zdDJcz1Yj7K3RHOEZVyncN4rtUHnuyv4Gp5wwOCZI1_aB1uPrtJg_c_c?url=https%3A%2F%2Fwww.teva.com" target="_blank" rel="sponsored nofollow noopener">Shop Teva</a></p>
+        </div>
+        <p>Start from the tag, confirm the price on the product page, and check the colour count before you fall for a shade that is nearly gone. The pairs above are the ones currently listed in the seasonal deals.</p>
+        <p style="font-size:13px;color:#888;">Teva 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/8238njeBa6hdVKD9FvKgU3JRBT1rbFV7AW3aTa_b9ENMQpV6kJAR2NI6zdDJcz1Yj7K3RHOEZVyncN4rtUHnuyv4Gp5wwOCZI1_aB1uPrtJg_c_c?url=https%3A%2F%2Fwww.teva.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>The Daily Verdict</h4>
+                <p>An independent product review desk covering apparel, home, electronics and beauty for readers in North America and Europe.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Departments</h4>
+                <a href="../index.html#departments">Apparel &amp; Footwear</a>
+                <a href="../index.html#departments">Home &amp; Appliances</a>
+                <a href="../index.html#departments">Electronics &amp; Audio</a>
+                <a href="../index.html#departments">Beauty &amp; Wellness</a>
+            </div>
+            <div class="foot-col">
+                <h4>Sections</h4>
+                <a href="../index.html#home">Front Page</a>
+                <a href="../index.html#dispatches">All Reviews</a>
+                <a href="../index.html#about">About the Desk</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="colophon">&copy; 2026 The Daily Verdict &middot; Some links are affiliate links &middot; Printed on the internet</div>
+    </div>
+</footer>
+</body>
+</html>
